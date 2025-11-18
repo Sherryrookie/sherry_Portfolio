@@ -4,7 +4,7 @@ import React, {FC, memo} from 'react';
 import {SectionId} from '../../data/data';
 // import apriltag_localize from '../../images/portfolio/amtrak/apriltag_localize.png';
 import Creative_Idea from '../../images/portfolio/amtrak/Creative_Idea.png';
-import portfolio_amtrak from '../../images/portfolio/amtrak/portfolio_amtrak.jpg';
+// import portfolio_amtrak from '../../images/portfolio/amtrak/portfolio_amtrak.jpg';
 import Problem_Framing from '../../images/portfolio/amtrak/Problem_Framing.png';
 import Strategy from '../../images/portfolio/amtrak/Strategy.png';
 import Section from '../Layout/Section';
