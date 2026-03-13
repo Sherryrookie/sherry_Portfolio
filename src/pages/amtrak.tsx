@@ -3,7 +3,7 @@ import {FC, memo} from 'react';
 
 import Page from '../components/Layout/Page';
 import Footer from '../components/Sections/Footer';
-import Spot from '../components/Sections/amtrak';
+import Amtrak from '../components/Sections/amtrak';
 import {homePageMeta} from '../data/data';
 
 
@@ -15,7 +15,7 @@ const Home: FC = memo(() => {
   return (
     <Page description={description} title={title}>
       <Header />
-      <Spot />
+      <Amtrak />
       <Footer />
 
     </Page>

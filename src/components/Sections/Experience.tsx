@@ -82,8 +82,8 @@ const Experience: FC = memo(() => {
   }, []);
 
   return (
-    <Section className="bg-[#fffaf3]" sectionId={SectionId.Experience}>
-      <div ref={sectionRef} className="-mt-20">
+    <Section className="bg-[#fffaf3] scroll-mt-6" sectionId={SectionId.Experience}>
+      <div ref={sectionRef} className="pt-6 sm:pt-8">
         <div className="mb-6 sm:mb-7">
           <h2 className="text-3xl font-bold tracking-tight text-[#201d1a] sm:text-4xl">
             Experience

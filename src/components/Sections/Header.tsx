@@ -49,21 +49,21 @@ const Header: FC = memo(() => {
 const DesktopNav: FC<{navItems: NavItemConfig[]; currentSection: SectionId | null}> = memo(
   ({navItems, currentSection}) => {
     const baseClass =
-      '-m-1.5 rounded-full px-4 py-2 text-sm font-semibold transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d7cab8]';
-    const activeClass = classNames(
-      baseClass,
-      'bg-[#f5ede1] text-[#201d1a] shadow-[0_4px_12px_rgba(98,82,59,0.08)]',
-    );
-    const inactiveClass = classNames(
+  'rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#201d1a]';
+const activeClass = classNames(
   baseClass,
-  'text-[#f5ede1] hover:bg-white/10 hover:text-[#f5ede1]'
+  'bg-[#efe4d3] text-[#201d1a] shadow-[0_2px_6px_rgba(32,29,26,0.05)]',
+);
+const inactiveClass = classNames(
+  baseClass,
+  'text-[#201d1a] hover:bg-[#f3eadc]'
 );
 
     return (
       <header
         className="fixed top-4 z-50 hidden w-full px-4 sm:block"
         id={headerID}>
-        <div className="mx-auto flex max-w-fit items-center justify-center rounded-full border border-[#e6ddd0] bg-[#fffaf3]/88 px-4 py-2 shadow-[0_8px_24px_rgba(98,82,59,0.06)] backdrop-blur-md">
+        <div className="mx-auto flex max-w-fit items-center justify-center rounded-full border border-[#201d1a] bg-[#fffaf3] px-4 py-2 shadow-[0_8px_24px_rgba(32,29,26,0.06)]">
           <nav className="flex justify-center gap-x-2">
             {navItems.map(item => (
               <NavItem

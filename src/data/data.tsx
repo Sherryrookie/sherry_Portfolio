@@ -68,7 +68,7 @@ export const heroData: Hero = {
     <>
       <p className="prose-sm text-[#746d65] sm:prose-base lg:prose-lg">
   I'm Sherry Hsu (Hua-Ying Hsu, 徐華霙), a Master's student in Marketing at Purdue University, with interests in{" "}
-  <strong className="text-[#7a5c46]">
+  <strong className="text-[#fffaf0]">
     product marketing, strategic marketing, and marketing communications
   </strong>.
 </p>
@@ -180,36 +180,36 @@ export const skills: SkillGroup[] = [
 export const portfolioItems: PortfolioItem[] = [
   {
     title: "Conjoint Analysis: Straming Services ",
-    description: `Shifted Amtrak from “outdated transport” to a culturally resonant, creator-driven travel lifestyle by building #MyAmtrakView-style UGC and measuring engagement, CTR, app downloads, and community growth.`,
-    url: "amtrak",
+    description: `Applied choice-based conjoint analysis to measure how consumers trade off price, ads, screens, and unique features across streaming plans, then translated the findings into an interactive simulator.`,
+    url: "Netflix",
     image: porfolionetflix,
     tech: "Python, Vibe Coding, Tableau, Conjoint Analysis, Market Share Analysis",
     link: [
       {
         text: "Slides",
-        href: "https://docs.google.com/presentation/d/1lunU_o41CPb9ULJ9qPBcykPXkTMB6Ycl/edit?usp=drive_link&ouid=104759352879975631173&rtpof=true&sd=true",
+        href: "https://drive.google.com/file/d/1aufLZYU6uRqsDxT_5zBCAZMqouQXcso7/view?usp=drive_link",
       },
-      // {
-      //   text: "Issue Discussion in City Science Summit 2022",
-      //   href: "https://www.youtube.com/watch?v=q2A-BApijoc&list=PLdxKi6kbAWz4A5EB4V9P84vUFUSYpJR8w",
-      // },
+      {
+        text: "Full Report",
+        href: "https://drive.google.com/file/d/1KuJSYk8jOWD24wDrfx7GYczRPaK19eyT/view?usp=drive_link",
+      },
     ],
   },
   {
     title: "Apple Pricing Strategies",
-    description: `Shifted Amtrak from “outdated transport” to a culturally resonant, creator-driven travel lifestyle by building #MyAmtrakView-style UGC and measuring engagement, CTR, app downloads, and community growth.`,
-    url: "amtrak",
+    description: `Analyzed Apple’s premium iPhone pricing through survey insights and financial validation, showing how brand equity, upgrade thresholds, and ecosystem lock-in sustain pricing power.`,
+    url: "Apple",
     image: porfolioapple,
     tech: "Python, Vibe Coding, Survey Design, Data Visualization",
     link: [
       {
         text: "Slides",
-        href: "https://docs.google.com/presentation/d/1lunU_o41CPb9ULJ9qPBcykPXkTMB6Ycl/edit?usp=drive_link&ouid=104759352879975631173&rtpof=true&sd=true",
+        href: "https://drive.google.com/file/d/1KPZtcB6F8DpFmRgh4yDGcZ1JU5NiHfjl/view?usp=drive_link",
       },
-      // {
-      //   text: "Issue Discussion in City Science Summit 2022",
-      //   href: "https://www.youtube.com/watch?v=q2A-BApijoc&list=PLdxKi6kbAWz4A5EB4V9P84vUFUSYpJR8w",
-      // },
+      {
+        text: "Full Report",
+        href: "https://drive.google.com/file/d/1lShzmz9KkWg-ohzPycPZb6IQtzXsHG-i/view?usp=drive_link",
+      },
     ],
   },
   {
@@ -221,7 +221,7 @@ export const portfolioItems: PortfolioItem[] = [
     link: [
       {
         text: "Slides",
-        href: "https://docs.google.com/presentation/d/1lunU_o41CPb9ULJ9qPBcykPXkTMB6Ycl/edit?usp=drive_link&ouid=104759352879975631173&rtpof=true&sd=true",
+        href: "https://drive.google.com/file/d/1sB3KgXx9HsHtHXRv0Z4YYgI0cq68Hk_o/view?usp=drive_link",
       },
       // {
       //   text: "Issue Discussion in City Science Summit 2022",
@@ -238,7 +238,7 @@ export const portfolioItems: PortfolioItem[] = [
     link: [
       {
         text: "Slides",
-        href: "https://docs.google.com/presentation/d/18VJ5ZkbCk0BufNTWgHRcNgtIf4IuFBQG/edit?usp=drive_link&ouid=104759352879975631173&rtpof=true&sd=true",
+        href: "https://drive.google.com/file/d/1UIzxIMlG9IOkGPGYo7XaQ-pdl1ZC_rDh/view?usp=drive_link",
       },
       // {
       //   text: "Issue Discussion in City Science Summit 2022",
@@ -255,7 +255,7 @@ export const portfolioItems: PortfolioItem[] = [
     link: [
       {
         text: "Slides",
-        href: "https://docs.google.com/presentation/d/1xgT_v6ew15oYNtJC0JNnEEjm8PQK5XCj/edit?usp=drive_link&ouid=104759352879975631173&rtpof=true&sd=true",
+        href: "https://drive.google.com/file/d/1FbEg3uAxiLf8IPHly8AEzXscpmHsb6XV/view?usp=drive_link",
       },
       // {
       //   text: "Issue Discussion in City Science Summit 2022",
@@ -289,12 +289,12 @@ export const portfolioItems: PortfolioItem[] = [
     tech: "Search/GTM Planning, Google Ads Analysis, UI Design",
     link: [
       {
-        text: "Full Report",
-        href: "https://drive.google.com/file/d/1k-332y9As1a4OtDon41wXjDuLBef4gkd/view?usp=sharing",
-      },
-      {
         text: "Slides",
         href: "https://drive.google.com/file/d/1ojzUmSkbIF-RFNZIM8-e89MXfYNFOO01/view?usp=drive_link",
+      },
+      {
+        text: "Full Report",
+        href: "https://drive.google.com/file/d/1k-332y9As1a4OtDon41wXjDuLBef4gkd/view?usp=sharing",
       },
     ],
   },

@@ -28,8 +28,8 @@ const About: FC = memo(() => {
   const { profileImageSrc, description, aboutItems } = aboutData;
 
   return (
-    <Section className="bg-[#fffaf3]" sectionId={SectionId.About}>
-      <div className="-mt-10">
+    <Section className="bg-[#fffaf3] scroll-mt-6" sectionId={SectionId.About}>
+      <div className="pt-6 sm:pt-8">
         <div className="mb-5">
           <h2 className="text-3xl font-semibold tracking-tight text-[#201d1a] sm:text-4xl">
             About Me

@@ -95,8 +95,8 @@ const Portfolio: FC = memo(() => {
   const standardItems = portfolioItems.slice(2, 8);
 
   return (
-    <Section className="bg-[#fffaf3]" sectionId={SectionId.Portfolio}>
-      <div className="-mt-14 flex flex-col gap-y-8">
+    <Section className="bg-[#fffaf3] scroll-mt-6" sectionId={SectionId.Portfolio}>
+      <div className="pt-6 sm:pt-8 flex flex-col gap-y-8">
         <div className="flex flex-col gap-y-3">
           <h2 className="text-3xl font-bold tracking-tight text-[#201d1a] sm:text-4xl">
             Portfolio

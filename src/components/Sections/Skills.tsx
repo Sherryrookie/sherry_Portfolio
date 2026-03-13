@@ -5,8 +5,8 @@ import Section from '../Layout/Section';
 
 const Skills: FC = memo(() => {
   return (
-    <Section className="bg-[#fffaf3]" sectionId={SectionId.Skills}>
-      <div className="-mt-20 flex flex-col gap-y-8">
+    <Section className="bg-[#fffaf3] scroll-mt-6" sectionId={SectionId.Skills}>
+      <div className="pt-6 sm:pt-8 flex flex-col gap-y-8">
         <div className="flex flex-col gap-y-3">
           <h2 className="text-3xl font-bold tracking-tight text-[#201d1a] sm:text-4xl">
             Skills

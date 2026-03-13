@@ -30,7 +30,7 @@ const Hero: FC = memo(() => {
 
         <div className="relative z-10 mx-auto flex w-full max-w-screen-lg px-4 sm:px-6 lg:px-8">
           <div className="w-full rounded-[2rem] border border-[#e8dfd2] bg-[#fffaf3]/88 p-6 text-center shadow-[0_18px_50px_rgba(98,82,59,0.10)] backdrop-blur-md sm:p-8 lg:p-10">
-            <h1 className="py-2 text-3xl font-semibold uppercase tracking-[0.08em] text-[#866652] sm:py-4 sm:text-5xl lg:text-7xl">
+            <h1 className="py-2 text-3xl font-semibold uppercase tracking-[0.08em] text-[#fffaf0] sm:py-4 sm:text-5xl lg:text-7xl">
               <TypeWriter />
             </h1>
 
