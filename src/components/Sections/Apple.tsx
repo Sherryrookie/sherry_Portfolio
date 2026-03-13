@@ -2,8 +2,8 @@ import Image from 'next/image';
 import React, { FC, memo } from 'react';
 
 import { SectionId } from '../../data/data';
-import Results1 from '../../images/portfolio/apple/Results1.png';
-import Results2 from '../../images/portfolio/apple/Results2.png';
+import Results1 from '../../images/portfolio/Apple/Results1.png';
+import Results2 from '../../images/portfolio/Apple/Results2.png';
 import Section from '../Layout/Section';
 
 const AppleFrame = ({ image, alt }: { image: any; alt: string }) => {
