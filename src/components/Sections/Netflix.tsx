@@ -46,8 +46,8 @@ const DashboardEmbed = () => {
       <tableau-viz
         id="tableau-viz"
         src="https://public.tableau.com/views/ConjointAnalysisforStreamingSerivce/Dashboard2?:showVizHome=no"
-        width="100%"
-        height="${window.innerWidth < 640 ? '1900' : window.innerWidth < 1024 ? '1400' : '1150'}"
+        width="${window.innerWidth < 640 ? '100%' : '1250'}"
+        height="${window.innerWidth < 640 ? '1350' : '1050'}"
         hide-tabs
         toolbar="bottom">
       </tableau-viz>
@@ -69,13 +69,13 @@ const DashboardEmbed = () => {
 const Netflix: FC = memo(() => {
   return (
     <Section className="bg-[#f7f2e8] text-[#1f1f1f]" sectionId={SectionId.None} noPadding>
-      <div className="mx-auto w-full max-w-[2500px] px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full max-w-[1350px] px-4 sm:px-6 lg:px-8">
         <div className="pt-32 pb-10 sm:pt-36 sm:pb-12 lg:pt-40 lg:pb-14">
           <h1 className="text-center text-[34px] font-medium leading-[1.05] tracking-[0.04em] text-[#7f6d5d] sm:text-[44px] md:text-[56px]">
             Conjoint Analysis: Streaming Service Strategy
           </h1>
 
-          <p className="mx-auto mt-5 max-w-3xl text-center text-base leading-8 text-[#5f564d] sm:text-lg">
+          <p className="mx-auto mt-5 max-w-6.5xl text-center text-base leading-8 text-[#5f564d] sm:text-lg">
             A conjoint-analysis project that explores how consumers evaluate streaming plans by
             trading off
             <span className="font-semibold text-[#8f7d69]"> price, brand, ads, screens, and unique features</span>.
