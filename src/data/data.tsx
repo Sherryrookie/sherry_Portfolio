@@ -13,6 +13,8 @@ import {
 import LinkedInIcon from '../components/Icon/LinkedInIcon';
 import heroImage from '../images/background.jpg';
 import porfoliopsyche from '../images/portfolio/psyche/portfolio_psyche.jpg';
+import porfolionetflix from '../images/portfolio/Netflix/portfolio_Netflix.png'
+import porfolioapple from '../images/portfolio/Apple/portfolio_Apple.png'
 import porfoliodelmonte from '../images/portfolio/DelMonte/portfolio_delmonte.jpg';
 import porfoliosmm from '../images/portfolio/smm/portfolio_smm.jpg';
 import porfoliorealworld from '../images/portfolio/realworld/portfolio_realworld.jpg';
@@ -45,6 +47,7 @@ export const homePageMeta: HomepageMeta = {
 export const SectionId = {
   Hero: 'hero',
   About: 'about',
+  Experience: 'experience',
   Contact: 'contact',
   Portfolio: 'portfolio',
   Resume: 'resume',
@@ -63,9 +66,12 @@ export const heroData: Hero = {
   name: `I'm Sherry Hsu.`,
   description: (
     <>
-      <p className="prose-sm text-stone-200 sm:prose-base lg:prose-lg">
-        I'm Sherry, Hua-Ying Hsu (徐華霙), a masters student from Purdue Ms Marketing. I am now interesting in <strong className="text-stone-100">product marketing, strategic marketing and program management</strong>.
-      </p>
+      <p className="prose-sm text-[#746d65] sm:prose-base lg:prose-lg">
+  I'm Sherry Hsu (Hua-Ying Hsu, 徐華霙), a Master's student in Marketing at Purdue University, with interests in{" "}
+  <strong className="text-[#7a5c46]">
+    product marketing, strategic marketing, and marketing communications
+  </strong>.
+</p>
     </>
   ),
   actions: [
@@ -157,12 +163,12 @@ export const skills: SkillGroup[] = [
         level: 5,
       },
       {
-        name: 'Microsoft Excel',
-        level: 7,
+        name: 'Tableau',
+        level: 6,
       },
       {
-        name: 'Google Analytics',
-        level: 5,
+        name: 'Microsoft Excel',
+        level: 7,
       },
     ],
   },
@@ -172,6 +178,40 @@ export const skills: SkillGroup[] = [
  * Portfolio section
  */
 export const portfolioItems: PortfolioItem[] = [
+  {
+    title: "Conjoint Analysis: Straming Services ",
+    description: `Shifted Amtrak from “outdated transport” to a culturally resonant, creator-driven travel lifestyle by building #MyAmtrakView-style UGC and measuring engagement, CTR, app downloads, and community growth.`,
+    url: "amtrak",
+    image: porfolionetflix,
+    tech: "Python, Vibe Coding, Tableau, Conjoint Analysis, Market Share Analysis",
+    link: [
+      {
+        text: "Slides",
+        href: "https://docs.google.com/presentation/d/1lunU_o41CPb9ULJ9qPBcykPXkTMB6Ycl/edit?usp=drive_link&ouid=104759352879975631173&rtpof=true&sd=true",
+      },
+      // {
+      //   text: "Issue Discussion in City Science Summit 2022",
+      //   href: "https://www.youtube.com/watch?v=q2A-BApijoc&list=PLdxKi6kbAWz4A5EB4V9P84vUFUSYpJR8w",
+      // },
+    ],
+  },
+  {
+    title: "Apple Pricing Strategies",
+    description: `Shifted Amtrak from “outdated transport” to a culturally resonant, creator-driven travel lifestyle by building #MyAmtrakView-style UGC and measuring engagement, CTR, app downloads, and community growth.`,
+    url: "amtrak",
+    image: porfolioapple,
+    tech: "Python, Vibe Coding, Survey Design, Data Visualization",
+    link: [
+      {
+        text: "Slides",
+        href: "https://docs.google.com/presentation/d/1lunU_o41CPb9ULJ9qPBcykPXkTMB6Ycl/edit?usp=drive_link&ouid=104759352879975631173&rtpof=true&sd=true",
+      },
+      // {
+      //   text: "Issue Discussion in City Science Summit 2022",
+      //   href: "https://www.youtube.com/watch?v=q2A-BApijoc&list=PLdxKi6kbAWz4A5EB4V9P84vUFUSYpJR8w",
+      // },
+    ],
+  },
   {
     title: "Discovery Learning: Amtrak",
     description: `Shifted Amtrak from “outdated transport” to a culturally resonant, creator-driven travel lifestyle by building #MyAmtrakView-style UGC and measuring engagement, CTR, app downloads, and community growth.`,
@@ -243,7 +283,7 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     title: "Digital Marketing Strategy Optimization: ABD Architects",
-    description: `Redesigned ABD Architects’ website from a static portfolio into a conversion-oriented, client-focused experience—reworking hierarchy, CTAs, and interactions—then paired it with a lightweight paid-search plan to drive qualified traffic.`,
+    description: `Redesigned ABD Architects’ website for conversions and supported it with a lightweight paid-search plan to drive qualified traffic.`,
     url: "ABDarchitects",
     image: porfoliosabd,
     tech: "Search/GTM Planning, Google Ads Analysis, UI Design",

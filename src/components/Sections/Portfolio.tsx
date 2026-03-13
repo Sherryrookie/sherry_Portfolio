@@ -1,130 +1,127 @@
-import {ArrowTopRightOnSquareIcon} from '@heroicons/react/24/outline';
-import classNames from "classnames";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  FC,
-  memo,
-  MouseEvent,
-  useCallback,
-  useEffect,
-  useRef,
-  useState,
-} from "react";
+import { FC, memo } from "react";
 
-import {isMobile} from "../../config";
-import {portfolioItems, SectionId} from "../../data/data";
-import {PortfolioItem} from "../../data/dataDef";
-import useDetectOutsideClick from "../../hooks/useDetectOutsideClick";
+import { portfolioItems, SectionId } from "../../data/data";
+import { PortfolioItem } from "../../data/dataDef";
 import Section from "../Layout/Section";
 
-const Portfolio: FC = memo(() => {
+const windowDots = [
+  "bg-[#ff5f57]",
+  "bg-[#febc2e]",
+  "bg-[#28c840]",
+];
+
+const WindowHeader: FC<{ label?: string }> = ({ label = "PORTFOLIO" }) => (
+  <div className="flex items-center justify-between border-b border-[#e8dfd2] px-4 py-3 sm:px-5">
+    <div className="flex items-center gap-2">
+      {windowDots.map((dot) => (
+        <span key={dot} className={`h-3.5 w-3.5 rounded-full ${dot}`} />
+      ))}
+    </div>
+    <div className="text-[11px] font-medium uppercase tracking-[0.28em] text-[#9a9389] sm:text-xs">
+      {label}
+    </div>
+  </div>
+);
+
+const PortfolioCard: FC<{
+  item: PortfolioItem;
+  large?: boolean;
+}> = ({ item, large = false }) => {
+  const { title, image, description, url, link } = item;
+
   return (
-    <Section className="bg-neutral-900" sectionId={SectionId.Portfolio}>
-      <div className="flex flex-col gap-y-8">
-        <h2 className="text-2xl font-bold text-neutral-200">Portfolio</h2>
-        {/* <div className="grid-col-2 md:grid-col-3 lg:grid-col-4 grid w-full"> */}
-        <div className="grid w-full grid-cols-2 gap-4 sm:gap-8 lg:gap-20">
-          {portfolioItems.map((item, index) => {
-            const {title, image, description, tech, link} = item;
-            return (
-              <div
-                className="duration-y mt-8 transform transition hover:scale-105"
-                key={`${title}-${index}`}
+    <article className="h-full overflow-hidden rounded-[1.7rem] border border-[#e6ddd0] bg-[#fcf8f1] shadow-[0_10px_24px_rgba(98,82,59,0.04)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_14px_28px_rgba(98,82,59,0.06)]">
+      <WindowHeader />
+
+      <div className={large ? "p-4 sm:p-5" : "p-4"}>
+        <Link href={`/${url}`} className="block">
+          <div className="relative mb-4 aspect-[16/10] overflow-hidden rounded-[1.2rem] border border-[#ede4d8] bg-[#f3eee6]">
+            <Image
+              alt={title}
+              className="object-cover"
+              fill
+              placeholder="blur"
+              src={image}
+            />
+          </div>
+
+          <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8f877d]">
+            {large ? "Featured Project" : "Case Study"}
+          </div>
+
+          <h3
+            className={`mt-3 font-semibold tracking-tight text-[#201d1a] ${
+              large
+                ? "text-[1.55rem] leading-tight sm:text-[1.75rem]"
+                : "text-[1.25rem] leading-tight"
+            }`}
+          >
+            {title}
+          </h3>
+
+          <p
+            className={`mt-3 text-[#5c554c] ${
+              large ? "text-[14px] leading-7" : "text-[13.5px] leading-6"
+            }`}
+          >
+            {description}
+          </p>
+        </Link>
+
+        {Array.isArray(link) && link.length > 0 && (
+          <div className="mt-4 flex flex-wrap gap-3">
+            {link.map((itemLink, index) => (
+              <a
+                key={`${itemLink.text}-${index}`}
+                href={itemLink.href}
+                target="_blank"
+                rel="noreferrer"
+                className="text-sm font-medium text-[#201d1a] underline decoration-[#cdbfae] underline-offset-4 hover:no-underline"
               >
-                <div
-                  className={classNames(
-                    "relative aspect-[16/9] w-full overflow-hidden rounded-lg shadow-lg shadow-black/30 lg:shadow-xl"
-                  )}
-                >
-                  <Image
-                    alt={title}
-                    className=""
-                    fill
-                    placeholder="blur"
-                    src={image}
-                  />
-                  <ItemOverlay item={item} />
-                </div>
-                <div className="p-2 sm:p-4">
-                  <div className="my-1 sm:my-2 text-sm sm:text-base md:text-lg font-medium text-neutral-200">
-                    <strong>{title}</strong>
-                    {/* {title} */}
-                  </div>
-                  <div className="my-1 sm:my-2 h-20 sm:h-32 text-xs sm:text-sm overflow-y-auto text-neutral-200">
-                    {description}
-                  </div>
-                  <div className="my-2 sm:my-4 flex flex-row text-xs sm:text-sm text-neutral-200">
-                    Tech: {tech ? tech : ""}
-                  </div>
-                  <div className="my-1 sm:my-2 justify-start text-xs text-neutral-200">
-                    <span className="mr-2">{link && `Link:`}</span>
-                    {link &&
-                      link.map((item, index) => (
-                        <Link
-                          className="mr-2 font-medium text-sky-500 underline hover:no-underline dark:text-sky-400"
-                          href={item.href}
-                          key={`${item}-${index}`}
-                        >
-                          {item.text}
-                        </Link>
-                      ))}
-                  </div>
-                </div>
-              </div>
-            );
-          })}
+                {itemLink.text}
+              </a>
+            ))}
+          </div>
+        )}
+      </div>
+    </article>
+  );
+};
+
+const Portfolio: FC = memo(() => {
+  const featuredItems = portfolioItems.slice(0, 2);
+  const standardItems = portfolioItems.slice(2, 8);
+
+  return (
+    <Section className="bg-[#fffaf3]" sectionId={SectionId.Portfolio}>
+      <div className="-mt-14 flex flex-col gap-y-8">
+        <div className="flex flex-col gap-y-3">
+          <h2 className="text-3xl font-bold tracking-tight text-[#201d1a] sm:text-4xl">
+            Portfolio
+          </h2>
+          <p className="max-w-2xl text-[15px] leading-7 text-[#6a6258] sm:text-base">
+            Selected work in pricing, brand strategy, growth marketing, and research.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+          {featuredItems.map((item, index) => (
+            <PortfolioCard item={item} key={`${item.title}-${index}`} large />
+          ))}
+        </div>
+
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
+          {standardItems.map((item, index) => (
+            <PortfolioCard item={item} key={`${item.title}-${index}`} />
+          ))}
         </div>
       </div>
     </Section>
   );
 });
 
-
 Portfolio.displayName = "Portfolio";
+
 export default Portfolio;
-
-const ItemOverlay: FC<{item: PortfolioItem}> = memo(({item: {url}}) => {
-  const [mobile, setMobile] = useState(false);
-  const [showOverlay, setShowOverlay] = useState(false);
-  const linkRef = useRef<HTMLAnchorElement>(null);
-
-  useEffect(() => {
-    // Avoid hydration styling errors by setting mobile in useEffect
-    if (isMobile) {
-      setMobile(true);
-    }
-  }, []);
-  useDetectOutsideClick(linkRef, () => setShowOverlay(false));
-
-  const handleItemClick = useCallback(
-    (event: MouseEvent<HTMLElement>) => {
-      if (mobile && !showOverlay) {
-        event.preventDefault();
-        setShowOverlay(!showOverlay);
-      }
-    },
-    [mobile, showOverlay],
-  );
-
-  return (
-    <a
-      className={classNames(
-        'absolute inset-0 h-full w-full transition-all duration-300',
-        {'opacity-0 hover:opacity-80': !mobile},
-        showOverlay ? 'opacity-80' : 'opacity-0',
-      )}
-      href={url}
-      onClick={handleItemClick}
-      ref={linkRef}
-      target="_blank">
-      <div className="relative h-full w-full p-4">
-        <div className="flex h-full w-full flex-col gap-y-2 overflow-y-auto overscroll-contain">
-          {/* <h2 className="text-center font-bold text-neutral-200 opacity-100"> More Details</h2> */}
-          {/* <p className="text-xs text-neutral-200 opacity-100 sm:text-sm">{description}</p> */}
-        </div>
-        <ArrowTopRightOnSquareIcon className="absolute bottom-1 right-1 h-4 w-4 shrink-0 text-black sm:bottom-2 sm:right-2" />
-      </div>
-    </a>
-  );
-});

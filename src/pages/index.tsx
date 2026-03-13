@@ -3,11 +3,13 @@ import {FC, memo} from 'react';
 
 import Page from '../components/Layout/Page';
 import About from '../components/Sections/About';
+import Experience from '../components/Sections/Experience';
 // import Contact from '../components/Sections/Contact';
 import Footer from '../components/Sections/Footer';
 import Hero from '../components/Sections/Hero';
 import Portfolio from '../components/Sections/Portfolio';
-import Resume from '../components/Sections/Resume';
+// import Resume from '../components/Sections/Resume';
+import Skills from '../components/Sections/Skills';
 // import Testimonials from '../components/Sections/Testimonials';
 import {homePageMeta} from '../data/data';
 
@@ -22,8 +24,10 @@ const Home: FC = memo(() => {
       
       <Hero />
       <About />
+      <Experience />
       <Portfolio />
-      <Resume />
+      {/* <Resume /> */}
+      <Skills />
       
       {/* <Testimonials /> */}
       {/* <Contact /> */}

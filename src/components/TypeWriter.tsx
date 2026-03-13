@@ -1,27 +1,27 @@
-import React, {FC, memo, useEffect, useRef} from "react";
+import React, { FC, memo, useEffect, useRef } from "react";
 import Typed from "typed.js";
 
 const TypeWriter: FC = memo(() => {
-  // Create reference to store the DOM element containing the animation
-  const el = useRef(null);
+  const el = useRef<HTMLSpanElement | null>(null);
 
   useEffect(() => {
+    if (!el.current) return;
+
     const typed = new Typed(el.current, {
-      strings: ["Hi, I'm Sherry"],
+      strings: ["Hi, I'm Sherry Hsu"],
       typeSpeed: 70,
+      showCursor: true,
+      cursorChar: "|",
     });
 
     return () => {
-      // Destroy Typed instance during cleanup to stop animation
       typed.destroy();
     };
   }, []);
 
-  return (
-    <div className="font-mono">
-      <span ref={el} />
-    </div>
-  );
+  return <span ref={el} />;
 });
+
+TypeWriter.displayName = "TypeWriter";
 
 export default TypeWriter;

@@ -1,63 +1,65 @@
 import classNames from "classnames";
 import Image from "next/image";
-import {FC, memo} from "react";
+import { FC, memo } from "react";
 
-import {heroData, SectionId} from "../../data/data";
+import { heroData, SectionId } from "../../data/data";
 import Section from "../Layout/Section";
 import Socials from "../Socials";
 import TypeWriter from "../TypeWriter";
 
 const Hero: FC = memo(() => {
-  const {imageSrc, name, description, actions} = heroData;
+  const { imageSrc, name, description, actions } = heroData;
 
   return (
-    <Section noPadding sectionId={SectionId.Hero}>
-      <div className="relative flex h-screen w-full items-center justify-center">
+    <Section
+      className="bg-[#fffdf8]"
+      noPadding
+      sectionId={SectionId.Hero}
+    >
+      <div className="relative flex min-h-screen w-full items-center justify-center overflow-hidden">
         <Image
           alt={`${name}-image`}
-          className="absolute z-0 h-full w-full object-cover"
+          className="absolute inset-0 z-0 h-full w-full object-cover"
           placeholder="blur"
           priority
           src={imageSrc}
         />
-        <div className="z-10 max-w-screen-lg px-3 sm:px-4 lg:px-0">
-          <div className="flex flex-col items-center gap-y-3 sm:gap-y-6 rounded-xl bg-gray-800/40 p-4 sm:p-6 text-center shadow-lg backdrop-blur-sm">
-            <h1 className="py-2 sm:py-4 text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-semibold text-neutral-200 ">
+
+        <div className="absolute inset-0 z-[1] bg-[#fffaf3]/78 backdrop-blur-sm" />
+        <div className="absolute inset-0 z-[2] bg-gradient-to-b from-[#fffdf8]/30 via-[#fbf7f0]/55 to-[#fffdf8]" />
+
+        <div className="relative z-10 mx-auto flex w-full max-w-screen-lg px-4 sm:px-6 lg:px-8">
+          <div className="w-full rounded-[2rem] border border-[#e8dfd2] bg-[#fffaf3]/88 p-6 text-center shadow-[0_18px_50px_rgba(98,82,59,0.10)] backdrop-blur-md sm:p-8 lg:p-10">
+            <h1 className="py-2 text-3xl font-semibold uppercase tracking-[0.08em] text-[#866652] sm:py-4 sm:text-5xl lg:text-7xl">
               <TypeWriter />
             </h1>
-            {description}
-            <div className="flex gap-x-4 text-neutral-100">
-                <Socials />
-              </div>
-              <div className="flex w-full justify-center gap-x-3 sm:gap-x-4">
-              {actions.map(({href, text, primary, Icon}) => (
+
+            <div className="mx-auto max-w-4xl text-[#6a6258]">
+              {description}
+            </div>
+
+            <div className="mt-6 flex justify-center gap-x-4 text-[#6a6258]">
+              <Socials />
+            </div>
+
+            <div className="mt-8 flex w-full justify-center gap-x-3 sm:gap-x-4">
+              {actions.map(({ href, text, primary, Icon }) => (
                 <a
                   className={classNames(
-                    "flex gap-x-2 rounded-full border-2 bg-none px-4 py-2 text-sm font-medium text-neutral-300 outline-none ring-offset-gray-700/80 hover:bg-gray-700/80 focus:outline-none focus:ring-2 focus:ring-offset-2 sm:text-base",
+                    "flex items-center gap-x-2 rounded-full border px-5 py-2.5 text-sm font-medium outline-none transition focus:outline-none focus:ring-2 focus:ring-[#d8cdbf] focus:ring-offset-2 sm:text-base",
                     primary
-                      ? // ? "border-orange-500 ring-orange-500"
-                        ""
-                      : "border-white ring-white"
+                      ? "border-[#d9cfbf] bg-[#f7efe3] text-[#201d1a] hover:bg-[#f2e8d8]"
+                      : "border-[#ddd3c6] bg-white/70 text-[#4f4942] hover:bg-[#f8f3ec]"
                   )}
                   href={href}
                   key={text}
                 >
                   {text}
-                  {Icon && (
-                    <Icon className="h-5 w-5 text-neutral-300 sm:h-6 sm:w-6" />
-                  )}
+                  {Icon && <Icon className="h-5 w-5 sm:h-6 sm:w-6" />}
                 </a>
               ))}
             </div>
           </div>
-        </div>
-        <div className="absolute inset-x-0 bottom-6 flex justify-center">
-          {/* <a
-            className="rounded-full bg-white p-1 ring-white ring-offset-2 ring-offset-gray-700/80 focus:outline-none focus:ring-2 sm:p-2"
-            href={`/#${SectionId.About}`}
-          >
-            <ChevronDownIcon className="h-5 w-5 bg-transparent sm:h-6 sm:w-6" />
-          </a> */}
         </div>
       </div>
     </Section>
