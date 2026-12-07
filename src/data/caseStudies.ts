@@ -21,7 +21,7 @@ export const caseStudies: Record<string, CaseStudyDetails> = {
     methodology: 'Discrete-choice survey and conjoint analysis.',
     tools: 'Python, Tableau, and survey responses.',
     findings: 'Price ranked highest in the model. We recommended testing a $9.99 entry plan.',
-    skills: ['Conjoint Analysis', 'Pricing Research', 'Tableau'],
+    skills: ['Python', 'Conjoint Analysis', 'Tableau', 'Pricing Strategy'],
     metrics: [
       {value: '74', label: 'Survey respondents'},
       {value: '888', label: 'Completed choice tasks'},
@@ -30,7 +30,7 @@ export const caseStudies: Record<string, CaseStudyDetails> = {
   },
   Apple: {
     category: 'Pricing & Analytics',
-    seoTitle: 'iPhone Pricing Strategy',
+    seoTitle: 'Apple iPhone Pricing Strategy',
     projectType: 'Academic team project',
     summary: 'A survey of 37 respondents and a review of Apple’s FY2025 filing informed recommendations on iPhone upgrade pricing and services bundling.',
     contribution: 'I co-authored the iPhone pricing report with three teammates.',
@@ -46,7 +46,7 @@ export const caseStudies: Record<string, CaseStudyDetails> = {
   },
   psyche: {
     category: 'Product & Growth Strategy',
-    seoTitle: 'Psyche | AI Product Strategy & GTM',
+    seoTitle: 'Psyche — AI Product Strategy',
     projectType: 'Entrepreneurship competition',
     summary: 'Psyche explored how a grief-support product might help people revisit memories privately. The team developed an early product and commercialization proposal that placed third at APEC YIE.',
     contribution: 'As co-founder and CMO, I conducted customer research and developed the marketing strategy.',
@@ -101,7 +101,7 @@ export const caseStudies: Record<string, CaseStudyDetails> = {
   },
   smm: {
     category: 'Brand & Digital Marketing',
-    seoTitle: 'Social Media & Campus Campaigns',
+    seoTitle: 'Social Media & Campaign Management',
     projectType: 'Published campaigns & live events',
     summary: 'Four campus and brand projects show how audience-focused content supported reach, views, follower counts, and event attendance.',
     contribution: 'I produced social content, created promotional materials, and helped coordinate events in campus ambassador and PR roles.',

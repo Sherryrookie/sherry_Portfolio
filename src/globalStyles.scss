@@ -208,8 +208,48 @@ li li {
   scroll-margin-block-start: 1rem;
 }
 
-.portfolio-intro + .portfolio-section {
-  padding-block-start: 0.5rem;
+.portfolio-affiliations {
+  display: grid;
+  align-items: baseline;
+  gap: 0.6rem 1.75rem;
+  padding-block: 0.85rem;
+  border-block: 1px solid var(--portfolio-line);
+}
+
+.portfolio-affiliations h2 {
+  color: var(--portfolio-muted);
+  font-size: var(--type-small);
+  font-weight: 600;
+}
+
+.portfolio-affiliations ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem 0.9rem;
+}
+
+.portfolio-affiliations li {
+  font-size: var(--type-small);
+  font-weight: 600;
+  list-style: none;
+}
+
+.portfolio-affiliations + .portfolio-section {
+  padding-block-start: clamp(1.35rem, 3vw, 2.15rem);
+}
+
+@media (min-width: 36rem) {
+  .portfolio-affiliations ul {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: clamp(1rem, 3vw, 2rem);
+  }
+}
+
+@media (min-width: 53rem) {
+  .portfolio-affiliations {
+    grid-template-columns: max-content 1fr;
+  }
 }
 
 .portfolio-heading {
@@ -326,14 +366,85 @@ li li {
   font-weight: 600;
 }
 
+.portfolio-featured-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-self: stretch;
+  gap: clamp(0.4rem, 1vw, 0.75rem);
+  max-width: 21rem;
+}
+
+.portfolio-featured-metrics > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--portfolio-line);
+}
+
+.portfolio-featured-metrics dt {
+  color: var(--portfolio-muted);
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+
+.portfolio-featured-metrics dd {
+  color: var(--portfolio-accent);
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
 .portfolio-case-link {
   margin-top: 0.45rem;
+}
+
+.project-disclosure {
+  margin-block-start: 0.7rem;
+}
+
+.project-disclosure summary {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  border-radius: 0.15rem;
+  color: var(--portfolio-accent);
+  cursor: pointer;
+  font-size: var(--type-small);
+  font-weight: 600;
+  list-style: none;
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+}
+
+.project-disclosure summary::-webkit-details-marker {
+  display: none;
+}
+
+.project-disclosure .project-disclosure-less,
+.project-disclosure[open] .project-disclosure-more {
+  display: none;
+}
+
+.project-disclosure[open] .project-disclosure-less {
+  display: inline;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .project-disclosure[open] .project-directory {
+    animation: project-gallery-reveal 160ms ease-out;
+  }
+
+  @keyframes project-gallery-reveal {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
 }
 
 .project-directory {
   display: grid;
   gap: 1.4rem;
-  margin-block-start: 1.5rem;
+  margin-block-start: 0.75rem;
   scroll-margin-block-start: 1rem;
 }
 
@@ -420,6 +531,51 @@ main[id="main-content"] ~ footer a:focus-visible,
 main[id="main-content"] :is(a, button):focus-visible {
   outline: 2px solid #88432f;
   outline-offset: 3px;
+}
+
+.portfolio-about-layout {
+  display: grid;
+  grid-template-areas: "heading portrait" "content content";
+  grid-template-columns: minmax(0, 1fr) 6.5rem;
+  max-width: 62rem;
+  align-items: start;
+  gap: 1.15rem 1rem;
+}
+
+.portfolio-about-heading {
+  grid-area: heading;
+  align-self: center;
+  margin: 0;
+}
+
+.portfolio-about-content {
+  grid-area: content;
+}
+
+.portfolio-about-portrait {
+  grid-area: portrait;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border: 1px solid var(--portfolio-line);
+  border-radius: 0.45rem;
+  object-fit: cover;
+  object-position: 50% 48%;
+}
+
+@media (min-width: 48rem) {
+  .portfolio-about-layout {
+    grid-template-areas: "heading heading" "content portrait";
+    grid-template-columns: minmax(0, 1fr) clamp(11rem, 20vw, 14rem);
+    row-gap: 1.125rem;
+    column-gap: clamp(1.75rem, 4.5vw, 3.5rem);
+  }
+}
+
+@media (min-width: 75rem) {
+  .portfolio-about-layout {
+    max-width: 66rem;
+  }
 }
 
 .portfolio-contact {

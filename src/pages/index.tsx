@@ -11,6 +11,7 @@ import {aboutData, homePageMeta, SectionId, socialLinks} from '../data/data';
 
 const linkedIn = socialLinks.find(link => link.label === 'LinkedIn');
 const email = aboutData.aboutItems.find(item => item.label === 'Email')?.text;
+const affiliations = ['Applied Materials', 'Purdue University', 'The Hoffman Agency', 'Advantech'];
 
 const Home: FC = memo(() => (
   <Page {...homePageMeta}>
@@ -31,6 +32,12 @@ const Home: FC = memo(() => (
       </header>
       <main id="main-content" tabIndex={-1}>
         <Hero />
+        <section aria-labelledby="affiliations-heading" className="portfolio-shell portfolio-affiliations">
+          <h2 id="affiliations-heading">Education &amp; professional experience</h2>
+          <ul role="list">
+            {affiliations.map(name => <li key={name}>{name}</li>)}
+          </ul>
+        </section>
         <Portfolio />
         <Experience />
         <About />

@@ -58,7 +58,7 @@ const PsycheProject: FC = memo(() => {
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-28 lg:pb-14">
           <h1 className="case-study-title text-center">
-            Psyche | Customer Research &amp; Product Strategy
+            Psyche — AI Product Strategy
           </h1>
 
           <p className="mx-auto mt-5 max-w-2xl text-center text-base leading-8 text-[#5f564d] sm:text-lg">

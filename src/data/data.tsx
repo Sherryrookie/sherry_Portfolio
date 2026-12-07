@@ -81,7 +81,10 @@ export const heroData: Hero = {
  */
 export const aboutData: About = {
   profileImageSrc: profilepic,
-  description: 'Brand communications work in Taiwan taught me how to understand audiences and communicate complex ideas. At Purdue University, I built on that foundation with quantitative research, pricing strategy, and business analytics. I now bring those perspectives to work at the intersection of customer insight, market intelligence, and technology.',
+  paragraphs: [
+    "I've always been curious about what drives people's decisions. My early experience in brand communications in Taiwan taught me to understand audiences, while my graduate studies at Purdue University gave me the analytical tools to explore the data behind their behavior.",
+    "At Applied Materials in Santa Clara, I brought these perspectives into the semiconductor industry through market intelligence and data automation. Today, I'm passionate about connecting data, customer insights, and technology to solve business problems and shape better product strategies.",
+  ],
   aboutItems: [
     {label: 'Location', text: 'West Lafayette, IN', Icon: MapIcon},
     {label: 'Email', text: 'sherrycamschool@gmail.com', Icon: SparklesIcon},
@@ -169,7 +172,7 @@ export const skills: SkillGroup[] = [
 export const portfolioItems: PortfolioItem[] = [
   {
     title: "Streaming Pricing & Packaging",
-    description: `Modeled streaming-plan choices and proposed an entry-price test.`,
+    description: `Price was the strongest driver of streaming subscription choice, at 42% of model-estimated attribute importance.`,
     indexTitle: "Streaming",
     url: "Netflix",
     image: porfolionetflix,
@@ -186,8 +189,8 @@ export const portfolioItems: PortfolioItem[] = [
     ],
   },
   {
-    title: "Psyche Product Strategy",
-    description: `Used customer research to position a grief-support concept I co-founded.`,
+    title: "Psyche — AI Product Strategy",
+    description: `Co-founded an early-stage AI grief-support venture and led positioning and go-to-market strategy. Psyche placed third at APEC YIE.`,
     indexTitle: "Psyche",
     url: "psyche",
     image: porfoliopsyche,
@@ -204,7 +207,7 @@ export const portfolioItems: PortfolioItem[] = [
     ],
   },
   {
-    title: "Apple Pricing Strategies",
+    title: "Apple iPhone Pricing Strategy",
     description: `Used survey data to inform iPhone upgrade pricing and service bundles.`,
     indexTitle: "Apple",
     url: "Apple",
@@ -223,7 +226,7 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     title: "Amtrak | Creator Campaign Proposal",
-    description: `Proposed a creator campaign to put rail travel on younger travelers’ shortlist.`,
+    description: `Developed a creator-led campaign proposal to increase rail travel consideration among Gen Z.`,
     indexTitle: "Amtrak",
     url: "amtrak",
     image: porfolioamtrak,
@@ -291,7 +294,7 @@ export const portfolioItems: PortfolioItem[] = [
     ],
   },
   {
-    title: "Undergrad Social Media Marketing",
+    title: "Social Media & Campaign Management",
     description: `Produced social content and promoted live events for students and brands.`,
     indexTitle: "Social Media",
     url: "smm",

@@ -56,8 +56,7 @@ const smm: FC = memo(() => {
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-28 lg:pb-14">
           <h1 className="case-study-title text-center">
-            <span className="block">Social Media Marketing &amp;</span>
-            <span className="block">Campus Ambassador Experience</span>
+            Social Media &amp; Campaign Management
           </h1>
 
 
