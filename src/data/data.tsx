@@ -34,7 +34,7 @@ import {
  * Page meta data
  */
 export const homePageMeta: HomepageMeta = {
-  title: 'Sherry Hsu | Marketing Analytics & Product Marketing',
+  title: 'Sherry Hsu — Marketing Analytics & Product Marketing',
   description: 'Selected work in market intelligence, pricing, customer segmentation, and product positioning.',
 };
 
@@ -81,11 +81,11 @@ export const heroData: Hero = {
  */
 export const aboutData: About = {
   profileImageSrc: profilepic,
-  description: 'My work spans market intelligence in semiconductors, consumer pricing research, and product strategy. My graduate studies in marketing are at Purdue University’s Mitch Daniels School of Business.',
+  description: 'Brand communications work in Taiwan taught me how to understand audiences and communicate complex ideas. At Purdue University, I built on that foundation with quantitative research, pricing strategy, and business analytics. I now bring those perspectives to work at the intersection of customer insight, market intelligence, and technology.',
   aboutItems: [
     {label: 'Location', text: 'West Lafayette, IN', Icon: MapIcon},
     {label: 'Email', text: 'sherrycamschool@gmail.com', Icon: SparklesIcon},
-    {label: 'Education', text: 'M.S. in Marketing, Purdue University', Icon: AcademicCapIcon},
+    {label: 'Education', text: 'M.S. in Marketing, Purdue University · December 2026', Icon: AcademicCapIcon},
   ],
 };
 

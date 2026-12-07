@@ -5,6 +5,7 @@ import {SectionId} from '../../data/data';
 import Campaign_Review from '../../images/portfolio/ABDarchitects/Campaign_Review.png';
 import Strategic_Revision from '../../images/portfolio/ABDarchitects/Strategic_Revision.png';
 import Section from '../Layout/Section';
+import CaseOverview from './CaseOverview';
 
 const AppleFrame = ({image, alt}: {image: any; alt: string}) => {
   return (
@@ -80,6 +81,7 @@ const About: FC = memo(() => {
         </div>
 
         <div className="space-y-8 pb-12 sm:space-y-10 sm:pb-16 lg:pb-20">
+          <CaseOverview project="ABDarchitects" />
           <ContentCard title="Project Scope & Key Deliverables">
             <ul className="space-y-4">
               <li>
@@ -102,7 +104,7 @@ const About: FC = memo(() => {
           <ContentCard
             image={Campaign_Review}
             alt="ABD Architects AECCC campaign diagnosis slide"
-            title="Campaign Diagnosis (AECCC Review)"
+            title="Google Ads &amp; Conversion Tracking Diagnosis"
           >
             <div>
               <h3 className="mb-3 text-lg font-semibold text-[#8f7d69]">AECCC Diagnosis</h3>
@@ -128,7 +130,7 @@ const About: FC = memo(() => {
           <ContentCard
             image={Strategic_Revision}
             alt="ABD Architects strategic revisions slide"
-            title="Strategic Revisions"
+            title="Recommended Targeting &amp; Measurement Changes"
           >
             <p>Based on the AECCC review, the strategy focuses on tracking, targeting, and a consistent brand presence.</p>
             <ol className="list-inside list-decimal space-y-2">

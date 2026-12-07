@@ -330,36 +330,77 @@ li li {
   margin-top: 0.45rem;
 }
 
-.portfolio-project-index {
+.project-directory {
+  display: grid;
+  gap: 1.4rem;
+  margin-block-start: 1.5rem;
+  scroll-margin-block-start: 1rem;
+}
+
+.project-thumbnail {
   display: flex;
-  gap: 0.35rem;
-  overflow-x: auto;
-  margin-top: 0.55rem;
-  padding: 0.25rem 0.25rem 0.5rem;
-  scrollbar-color: #c6b6a7 transparent;
-  scrollbar-width: thin;
-}
-
-.portfolio-project-index button {
-  flex: 1 0 auto;
-  min-height: 2.75rem;
-  padding: 0.45rem 0.7rem;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
   border: 1px solid var(--portfolio-line);
-  border-radius: 0.4rem;
+  border-radius: 0.55rem;
   background: #fffdf8;
-  color: var(--portfolio-muted);
-  font-size: var(--type-small);
-  white-space: nowrap;
 }
 
-.portfolio-project-index button:is(:hover, [aria-current='true']) {
-  border-color: #c9ac98;
-  background: #efe8df;
+.project-thumbnail:hover {
+  border-color: var(--portfolio-accent);
   color: var(--portfolio-accent);
 }
 
-.portfolio-project-index button[aria-current='true'] {
+.portfolio-contact {
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--portfolio-line);
+  border-radius: 0.75rem;
+  background: #efe8df;
+}
+
+.case-overview {
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid #e1d9ce;
+  border-radius: 0.75rem;
+  background: #fffdf8;
+  line-height: 1.6;
+}
+
+.case-overview-context {
+  margin-bottom: 0.5rem;
+  color: #88432f;
+  font-size: 0.875rem;
   font-weight: 600;
+}
+
+.case-overview .case-study-heading {
+  margin-bottom: 0.5rem;
+}
+
+.case-metrics {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  margin-top: 1rem;
+}
+
+.case-metrics > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  padding-top: 0.4rem;
+  border-top: 1px solid #e1d9ce;
+}
+
+.case-metrics dd {
+  color: #88432f;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.case-metrics dt {
+  font-size: 0.875rem;
 }
 
 .portfolio-timeline {

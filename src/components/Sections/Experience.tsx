@@ -9,7 +9,7 @@ const experiences = [
     organization: 'Applied Materials',
     location: 'Santa Clara, CA',
     description:
-      'Automated market intelligence reporting and partnered with BI to launch Tableau dashboards for pricing, inventory, and long-term forecasts.',
+      'Automated recurring market intelligence reporting and collaborated with business intelligence colleagues on dashboards.',
   },
   {
     period: 'Jan–May 2026',
@@ -17,7 +17,7 @@ const experiences = [
     organization: 'The Data Mine, Purdue University',
     location: 'West Lafayette, IN',
     description:
-      'Built a Python clustering model for 6,000–7,000 Roblox experience records per month. Used engagement, growth, retention, and volatility data to recommend advertiser segments and propose dashboard filters.',
+      'Applied Python and clustering methods to study engagement patterns in digital experiences.',
   },
   {
     period: 'Feb–Apr 2025',
@@ -25,7 +25,7 @@ const experiences = [
     organization: 'The Hoffman Agency',
     location: 'Taipei, Taiwan',
     description:
-      'Reviewed approximately 500 media records per month for Uber and Uber Eats. Tracked sentiment and competitor share of voice and drafted findings for three client-facing reports.',
+      'Analyzed media coverage, sentiment, and competitor share of voice, and drafted findings for client-facing reports.',
   },
   {
     period: 'Jun 2024–Apr 2025',
@@ -106,6 +106,7 @@ const Experience: FC = memo(() => {
           </li>
         ))}
       </ol>
+      <p className="mt-4 text-sm text-[var(--portfolio-muted)]">Selected professional projects are not publicly displayed due to confidentiality agreements.</p>
     </section>
   );
 });

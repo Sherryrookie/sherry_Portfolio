@@ -7,8 +7,10 @@ import Experience from '../components/Sections/Experience';
 import Hero from '../components/Sections/Hero';
 import Portfolio from '../components/Sections/Portfolio';
 import Skills from '../components/Sections/Skills';
-import Socials from '../components/Socials';
-import {homePageMeta, SectionId} from '../data/data';
+import {aboutData, homePageMeta, SectionId, socialLinks} from '../data/data';
+
+const linkedIn = socialLinks.find(link => link.label === 'LinkedIn');
+const email = aboutData.aboutItems.find(item => item.label === 'Email')?.text;
 
 const Home: FC = memo(() => (
   <Page {...homePageMeta}>
@@ -23,6 +25,7 @@ const Home: FC = memo(() => (
             <a className="py-1 hover:underline" href={`#${SectionId.Portfolio}`}>Work</a>
             <a className="py-1 hover:underline" href={`#${SectionId.Experience}`}>Experience</a>
             <a className="py-1 hover:underline" href={`#${SectionId.About}`}>About</a>
+            <a className="py-1 hover:underline" href={`#${SectionId.Contact}`}>Contact</a>
           </nav>
         </div>
       </header>
@@ -33,11 +36,17 @@ const Home: FC = memo(() => (
         <About />
         <Skills />
       </main>
-      <footer className="portfolio-shell pt-10 sm:pt-14">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--portfolio-line)] py-5 text-sm text-[var(--portfolio-muted)]">
-          <span>© {new Date().getFullYear()} Sherry Hsu</span>
-          <Socials />
+      <footer className="portfolio-shell portfolio-section" id={SectionId.Contact}>
+        <div className="portfolio-contact">
+          <h2 className="portfolio-heading">Let&apos;s connect.</h2>
+          <p>Open to full-time opportunities in marketing analytics, product marketing, and product strategy.</p>
+          <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold">
+            {email && <a className="portfolio-primary-link" href={`mailto:${email}`}>Email me</a>}
+            {linkedIn && <a className="portfolio-text-link" href={linkedIn.href} rel="noreferrer" target="_blank">LinkedIn ↗</a>}
+            <a className="portfolio-text-link" href="/Resume.pdf">Résumé ↗</a>
+          </div>
         </div>
+        <p className="py-5 text-sm text-[var(--portfolio-muted)]">© {new Date().getFullYear()} Sherry Hsu</p>
       </footer>
     </div>
   </Page>

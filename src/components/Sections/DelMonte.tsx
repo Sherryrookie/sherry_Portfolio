@@ -6,6 +6,7 @@ import Problem_Indentification from '../../images/portfolio/DelMonte/Problem_Ind
 import Marketing_Mix from '../../images/portfolio/DelMonte/Marketing_Mix.png';
 import Creative_Strategy from '../../images/portfolio/DelMonte/Creative_Strategy.png';
 import Section from '../Layout/Section';
+import CaseOverview from './CaseOverview';
 
 const AppleFrame = ({
   image,
@@ -106,6 +107,7 @@ const DelMonteProject: FC = memo(() => {
 
         {/* Sections */}
         <div className="space-y-8 pb-12 sm:space-y-10 sm:pb-16 lg:pb-20">
+          <CaseOverview project="DelMonte" />
           <ContentCard
             image={Problem_Indentification}
             alt="Del Monte problem framing and market challenges"
@@ -117,31 +119,12 @@ const DelMonteProject: FC = memo(() => {
               <span className="font-semibold">structural challenges</span> in the U.S. canned food market.
             </p>
 
-            <ul className="list-inside list-disc space-y-2">
-              <li>
-                Consumers on social platforms increasingly complain that products are{' '}
-                <span className="font-semibold text-[#8f7d69]">“too expensive”</span>, now selling for around{' '}
-                <span className="font-semibold">$1–2 per can</span> compared to roughly{' '}
-                <span className="font-semibold">$0.50</span> just a few years ago.
-              </li>
-              <li>
-                Competing brands such as <span className="font-semibold">Kroger</span> offer more convenient{' '}
-                <span className="font-semibold text-[#8f7d69]">easy-open lids</span>, making Del Monte appear less
-                user-friendly and less modern at the shelf.
-              </li>
-              <li>
-                Weak sales performance has led to{' '}
-                <span className="font-semibold text-[#8f7d69]">excess inventory and higher storage costs</span>,
-                signaling product stagnation and inefficient marketing investment.
-              </li>
-            </ul>
-
             <p>
-              These issues are amplified by broader <span className="font-semibold">financial pressure</span>—rising
-              costs, shrinking margins, and <span className="font-semibold text-[#8f7d69]">negative net income</span>{' '}
-              that contributed to a <span className="font-semibold">Chapter 11 bankruptcy filing</span>, ultimately
-              weakening <span className="font-semibold text-[#8f7d69]">Del Monte</span>&apos;s ability to compete as a{' '}
-              <span className="font-semibold">modern, relevant canned foods brand</span>.
+              Del Monte Foods announced a balance-sheet restructuring and voluntary Chapter 11 proceedings on July 1, 2025.
+              The <a className="underline underline-offset-4" href="https://www.prnewswire.com/news-releases/del-monte-foods-announces-strategic-action-to-strengthen-financial-position-and-pursue-a-value-maximizing-sale-302496385.html">company announcement</a> establishes the financial context for this proposal.
+            </p>
+            <p>
+              Shelf life and convenience are the product attributes behind the proposal. The team used them to develop two use cases for the same pantry staple: everyday meals and preparedness. The messaging hypothesis would need to be tested with shoppers.
             </p>
           </ContentCard>
 

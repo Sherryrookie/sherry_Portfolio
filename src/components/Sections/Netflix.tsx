@@ -3,6 +3,7 @@ import Script from 'next/script';
 
 import {SectionId} from '../../data/data';
 import Section from '../Layout/Section';
+import CaseOverview from './CaseOverview';
 
 const AppleFrame = ({children}: {children: React.ReactNode}) => {
   return (
@@ -79,8 +80,7 @@ const Netflix: FC = memo(() => {
           </h1>
 
           <p className="mx-auto mt-5 max-w-3xl text-center text-base leading-8 text-[#5f564d] sm:text-lg">
-            In our 74-person conjoint study, price accounted for 42% of model-estimated attribute
-            importance. We recommended testing a $9.99 entry tier before adding premium features.
+            A choice-based conjoint study and interactive simulator for testing subscription plans.
           </p>
           <div className="mt-6 flex justify-center">
             <a
@@ -94,11 +94,10 @@ const Netflix: FC = memo(() => {
         </div>
 
         <div className="space-y-8 pb-12 sm:space-y-10 sm:pb-16 lg:pb-20">
-          <ContentCard title="My Role &amp; Method">
+          <CaseOverview project="Netflix" />
+          <ContentCard title="Research Design &amp; Method">
             <p>
-              In this academic team project, I built a conditional-logit conjoint model in Python and
-              created a Tableau simulator for comparing subscription plans. We analyzed 888 choice tasks
-              from 74 respondents to estimate how price, brand, ads, simultaneous screens, and content
+              We analyzed 888 choice tasks from 74 respondents using a conditional-logit model to estimate how price, brand, ads, simultaneous screens, and content
               features influenced plan choice.
             </p>
           </ContentCard>

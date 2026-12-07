@@ -5,6 +5,7 @@ import { SectionId } from '../../data/data';
 import Results1 from '../../images/portfolio/Apple/Results1.png';
 import Results2 from '../../images/portfolio/Apple/Results2.png';
 import Section from '../Layout/Section';
+import CaseOverview from './CaseOverview';
 
 const AppleFrame = ({ image, alt }: { image: any; alt: string }) => {
   return (
@@ -66,6 +67,7 @@ const Apple: FC = memo(() => {
         </div>
 
         <div className="space-y-8 pb-12 sm:space-y-10 sm:pb-16 lg:pb-20">
+          <CaseOverview project="Apple" />
           <ContentCard title="Project Overview">
             <p>
               This project explores a central pricing question for Apple: how to maintain premium
@@ -151,10 +153,9 @@ const Apple: FC = memo(() => {
             </div>
           </div>
 
-          <ContentCard title="Financial Validation and Insights">
+          <ContentCard title="Financial Context">
             <p>
-              The survey findings were reinforced with Apple&apos;s broader financial structure.
-              According to the report, Apple&apos;s 2025 total net sales were
+              Apple&apos;s <a className="underline underline-offset-4" href="https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm">FY2025 Form 10-K</a> provides context on revenue and margins. Apple reported total net sales of
               <span className="font-semibold"> $416.161B</span>, iPhone revenue was
               <span className="font-semibold"> $209.586B</span>, and Services revenue reached
               <span className="font-semibold"> $109.158B</span>. Total gross margin was
@@ -164,8 +165,7 @@ const Apple: FC = memo(() => {
             </p>
 
             <p>
-              Taken together, the evidence suggests that Apple&apos;s pricing power is sustained by
-              three reinforcing mechanisms:
+              The survey and financial context suggest three hypotheses about Apple&apos;s pricing power, which would require further research to test:
               <span className="font-semibold text-[#8f7d69]"> premium signaling</span>,
               <span className="font-semibold text-[#8f7d69]"> ecosystem lock-in</span>, and
               <span className="font-semibold text-[#8f7d69]"> nonlinear versioning</span>. This

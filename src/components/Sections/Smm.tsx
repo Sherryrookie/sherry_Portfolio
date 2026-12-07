@@ -7,6 +7,7 @@ import skyline_CA from '../../images/portfolio/smm/skyline_CA.png';
 import Cake_CA from '../../images/portfolio/smm/Cake_CA.png';
 import Ad_CA from '../../images/portfolio/smm/Ad_CA.png';
 import Section from '../Layout/Section';
+import CaseOverview from './CaseOverview';
 
 const AppleFrame = ({image, alt, width, height}: {image: any; alt: string; width?: number; height?: number}) => {
   return (
@@ -69,6 +70,7 @@ const smm: FC = memo(() => {
         </div>
 
         <div className="space-y-8 pb-12 sm:space-y-10 sm:pb-16 lg:pb-20">
+          <CaseOverview project="smm" />
           <ContentCard
             title="2022.7 – 2023.6 NTNU English Dept. PR Officer"
             image={NTNUENG_PR}
@@ -84,7 +86,7 @@ const smm: FC = memo(() => {
               <li>Designed cohesive post templates for campaigns such as <span className="font-semibold text-[#8f7d69]">SnowENG Wonderland</span> and English Night countdowns.</li>
               <li>Created sponsor spotlight posts to showcase collaborating brands and supporters.</li>
               <li>Balanced friendly, student-centered visuals with clear information hierarchy to drive event awareness and sign-ups.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Results:</span> during my term, Facebook followers reached <span className="font-semibold">3,612</span> and Instagram followers reached <span className="font-semibold">9,578</span>, with page views growing to <span className="font-semibold">1,077</span> on Facebook and around <span className="font-semibold">13k</span> on Instagram.</li>
+              <li><span className="font-semibold text-[#8f7d69]">Results:</span> during my term, Facebook followers reached <span className="font-semibold">3,612</span> and Instagram followers reached <span className="font-semibold">9,578</span>, with page-view counts of <span className="font-semibold">1,077</span> on Facebook and around <span className="font-semibold">13k</span> on Instagram.</li>
             </ul>
           </ContentCard>
 
@@ -130,7 +132,7 @@ const smm: FC = memo(() => {
             height={300}
           >
             <p>
-              As an Advantech Taiwan Campus Ambassador, I create <span className="font-semibold text-[#8f7d69]">Instagram posts, reels, and on-site event content</span> that showcase company culture and internship opportunities.
+              As an Advantech Taiwan Campus Ambassador, I created <span className="font-semibold text-[#8f7d69]">Instagram posts, reels, and on-site event content</span> that showcase company culture and internship opportunities.
             </p>
             <ul className="list-inside list-disc space-y-1">
               <li>Shot and edited short interview-style reels and street interviews to introduce Advantech&apos;s programs in a friendly way.</li>

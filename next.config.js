@@ -15,6 +15,16 @@ const nextConfig = {
 
     return config;
   },
+  async redirects() {
+    return [
+      {
+        source: '/:path*',
+        has: [{type: 'host', value: 'www.sherryhsu-portfolio.com'}],
+        destination: 'https://sherryhsu-portfolio.com/:path*',
+        permanent: true,
+      },
+    ];
+  },
   compress: true,
   generateEtags: true,
   pageExtensions: ['tsx', 'mdx', 'ts'],

@@ -1,14 +1,16 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import {useRouter} from 'next/router';
-import {FC, memo, useEffect, useRef, useState} from 'react';
+import {FC, memo, useEffect, useState} from 'react';
 
+import {caseStudies} from '../../data/caseStudies';
 import {portfolioItems, SectionId} from '../../data/data';
+
+const categories = ['Pricing & Analytics', 'Product & Growth Strategy', 'Brand & Digital Marketing'] as const;
 
 const Portfolio: FC = memo(() => {
   const [activeIndex, setActiveIndex] = useState(0);
   const {query} = useRouter();
-  const indexRef = useRef<HTMLDivElement>(null);
   const count = portfolioItems.length;
   const project = portfolioItems[activeIndex];
 
@@ -20,20 +22,6 @@ const Portfolio: FC = memo(() => {
     const index = portfolioItems.findIndex(item => item.url === query.project);
     if (index >= 0) setActiveIndex(index);
   }, [query.project]);
-
-  useEffect(() => {
-    const rail = indexRef.current;
-    const activeButton = rail?.querySelector('[aria-current="true"]');
-    if (!rail || !activeButton) return;
-
-    const railBounds = rail.getBoundingClientRect();
-    const buttonBounds = activeButton.getBoundingClientRect();
-    const delta = buttonBounds.left < railBounds.left
-      ? buttonBounds.left - railBounds.left
-      : Math.max(0, buttonBounds.right - railBounds.right);
-
-    if (delta) rail.scrollLeft += delta;
-  }, [activeIndex]);
 
   return (
     <section aria-roledescription="carousel" aria-labelledby="selected-work" className="portfolio-shell portfolio-section" id={SectionId.Portfolio}>
@@ -57,6 +45,9 @@ const Portfolio: FC = memo(() => {
           </button>
         </div>
       </div>
+      <a className="mb-3 inline-block text-sm font-semibold text-[var(--portfolio-accent)] underline underline-offset-4" href="#all-projects">
+        View all {count} projects
+      </a>
 
       <article aria-label={`${activeIndex + 1} of ${count}`} aria-roledescription="slide" className="portfolio-slide" id="current-project">
         <Link
@@ -85,19 +76,25 @@ const Portfolio: FC = memo(() => {
         </div>
       </article>
 
-      <div aria-label="Jump to a case study" className="portfolio-project-index" ref={indexRef} role="group">
-        {portfolioItems.map((item, index) => (
-          <button
-            aria-controls="current-project"
-            aria-current={index === activeIndex ? 'true' : undefined}
-            aria-label={`Show ${item.title}`}
-            key={item.url}
-            onClick={() => setActiveIndex(index)}
-            type="button">
-            {item.indexTitle}
-          </button>
+      <section aria-label="All projects" className="project-directory" id="all-projects">
+        {categories.map(category => (
+          <section key={category}>
+            <h3 className="mb-3 text-lg font-semibold">{category}</h3>
+            <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3">
+              {portfolioItems.filter(item => caseStudies[item.url].category === category).map(item => (
+                <li className="list-none" key={item.url}>
+                  <Link className="project-thumbnail" href={`/${item.url}`}>
+                    <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#efe8df]">
+                      <Image alt="" className="object-contain p-1" fill sizes="(min-width: 1120px) 275px, (min-width: 640px) 30vw, 45vw" src={item.image} />
+                    </div>
+                    <span className="px-3 py-2 text-sm font-semibold">{item.title} <span aria-hidden="true">↗</span></span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
         ))}
-      </div>
+      </section>
       <p aria-atomic="true" aria-live="polite" className="sr-only">
         Project {activeIndex + 1} of {count}: {project.title}
       </p>

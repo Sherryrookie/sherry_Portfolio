@@ -6,6 +6,7 @@ import Creative_Idea from '../../images/portfolio/amtrak/Creative_Idea.png';
 import Problem_Framing from '../../images/portfolio/amtrak/Problem_Framing.png';
 import Strategy from '../../images/portfolio/amtrak/Strategy.png';
 import Section from '../Layout/Section';
+import CaseOverview from './CaseOverview';
 
 const AppleFrame = ({image, alt}: {image: any; alt: string}) => {
   return (
@@ -85,6 +86,7 @@ const AmtrakProject: FC = memo(() => {
         </div>
 
         <div className="space-y-8 pb-12 sm:space-y-10 sm:pb-16 lg:pb-20">
+          <CaseOverview project="amtrak" />
           <ContentCard image={Problem_Framing} alt="Amtrak Problem Framing Slide" title="Problem Framing">
             <p>The strategy begins by identifying why Amtrak is underperforming in the travel consideration set for younger users:</p>
             <ul className="list-inside list-disc space-y-2">
@@ -182,6 +184,10 @@ const AmtrakProject: FC = memo(() => {
               elevating the brand&apos;s relevance among young audiences.
             </p>
           </ContentCard>
+          <section className="case-overview">
+            <h2 className="case-study-heading">Proposed Measurement Plan</h2>
+            <p>Track creator-content engagement and click-through rate, then use tagged links to measure app downloads and first-trip actions where tracking is available. Compare results by creative and channel during a pilot. These are proposed KPIs.</p>
+          </section>
         </div>
       </div>
     </Section>

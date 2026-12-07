@@ -3,45 +3,49 @@ import Head from 'next/head';
 import {useRouter} from 'next/router';
 import {memo, PropsWithChildren} from 'react';
 
+import {caseStudies} from '../../data/caseStudies';
+import {portfolioItems} from '../../data/data';
 import {HomepageMeta} from '../../data/dataDef';
 
-// 這裡改成你的網域
 const siteUrl = 'https://sherryhsu-portfolio.com';
 
-// 這裡用的是 public/portfolio_cover.png
 const ogImageUrl = `${siteUrl}/portfolio_cover.png`;
 
 const Page: NextPage<PropsWithChildren<HomepageMeta>> = memo(
-  ({children, title, description}) => {
-    const {asPath: pathname} = useRouter();
-    const pageUrl = `${siteUrl}${pathname}`;
+  ({children, title, description, ogImageUrl: suppliedImage}) => {
+    const {pathname} = useRouter();
+    const project = portfolioItems.find(item => pathname === `/${item.url}`);
+    const details = project && caseStudies[project.url];
+    const pageUrl = new URL(pathname, siteUrl).href;
+    const pageTitle = details ? `${details.seoTitle} — Sherry Hsu` : title;
+    const pageDescription = details?.summary ?? description;
+    const projectImage = typeof project?.image === 'string' ? project.image : project?.image.src;
+    const socialImage = new URL(suppliedImage ?? projectImage ?? ogImageUrl, siteUrl).href;
 
     return (
       <>
         <Head>
-          <title>{title}</title>
-          <meta name="description" content={description} />
+          <title>{pageTitle}</title>
+          <meta name="description" content={pageDescription} />
 
           {/* canonical */}
           <link rel="canonical" href={pageUrl} key="canonical" />
 
           <link href="/favicon.ico" rel="icon" sizes="any" />
-          <link href="/icon.svg" rel="icon" type="image/svg+xml" />
-          <link href="/apple-touch-icon.png" rel="apple-touch-icon" />
           <link href="/site.webmanifest" rel="manifest" />
 
           {/* Open Graph / LinkedIn 會看這裡 */}
           <meta property="og:type" content="website" />
-          <meta property="og:title" content={title} />
-          <meta property="og:description" content={description} />
+          <meta property="og:title" content={pageTitle} />
+          <meta property="og:description" content={pageDescription} />
           <meta property="og:url" content={pageUrl} />
-          <meta property="og:image" content={ogImageUrl} />
+          <meta property="og:image" content={socialImage} />
 
           {/* Twitter 卡片 */}
           <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={title} />
-          <meta name="twitter:description" content={description} />
-          <meta name="twitter:image" content={ogImageUrl} />
+          <meta name="twitter:title" content={pageTitle} />
+          <meta name="twitter:description" content={pageDescription} />
+          <meta name="twitter:image" content={socialImage} />
         </Head>
         {children}
       </>

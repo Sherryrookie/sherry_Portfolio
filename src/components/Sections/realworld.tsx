@@ -7,6 +7,7 @@ import Marketing_Tactics from '../../images/portfolio/realworld/Marketing_Tactic
 import Creative_Concept from '../../images/portfolio/realworld/Creative_Concept.png';
 import Creative_Campaign from '../../images/portfolio/realworld/Creative_Campaign.png';
 import Section from '../Layout/Section';
+import CaseOverview from './CaseOverview';
 
 const AppleFrame = ({image, alt}: {image: any; alt: string}) => {
   return (
@@ -80,6 +81,7 @@ const Realworld: FC = memo(() => {
         </div>
 
         <div className="space-y-8 pb-12 sm:space-y-10 sm:pb-16 lg:pb-20">
+          <CaseOverview project="realworld" />
           <ContentCard image={Problem_Framing} alt="Problem Framing" title="Problem Framing">
             <p>
               Young adults are highly connected and app-savvy, yet still feel overwhelmed by “adulting.” They juggle
@@ -164,6 +166,10 @@ const Realworld: FC = memo(() => {
               <p>Host workshops and Q&amp;A sessions on key topics such as salary negotiation, budgeting, and credit building. By responding to real questions and feedback, <span className="font-semibold text-[#8f7d69]">Realworld</span> becomes a long-term support system rather than a one-time download.</p>
             </div>
           </ContentCard>
+          <section className="case-overview">
+            <h2 className="case-study-heading">Trust &amp; Conversion Test</h2>
+            <p>Test whether a clearer value proposition improves acquisition and whether a plain-language explanation of data collection improves onboarding. Compare click-through, onboarding completion, and first-task activation against the current flow, and track trust feedback alongside conversion.</p>
+          </section>
         </div>
       </div>
     </Section>
