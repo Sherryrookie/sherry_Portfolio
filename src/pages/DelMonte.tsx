@@ -15,7 +15,9 @@ const Home: FC = memo(() => {
   return (
     <Page description={description} title={title}>
       <Header />
-      <DelMonte />
+      <main id="main-content" tabIndex={-1}>
+        <DelMonte />
+      </main>
       <Footer />
 
     </Page>

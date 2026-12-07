@@ -63,7 +63,7 @@ const smm: FC = memo(() => {
 
           <p className="mx-auto mt-5 max-w-2xl text-center text-base leading-8 text-[#5f564d] sm:text-lg">
             From 2022 to 2025, I have worked as a campus ambassador and PR officer for{' '}
-            <span className="font-semibold text-[#8f7d69]">Advantech, Cake, Skyline, and the NTNU English Department</span>,
+            <span className="font-semibold text-[#766552]">Advantech, Cake, Skyline, and the NTNU English Department</span>,
             planning social campaigns, creating Instagram posts, stories, and reels, and hosting
             on-campus activities that connect brands with students.
           </p>
@@ -79,14 +79,14 @@ const smm: FC = memo(() => {
           >
             <p>
               As the PR Officer for the NTNU English Department, I was responsible for the department&apos;s{' '}
-              <span className="font-semibold text-[#8f7d69]">social media visual identity</span>, from event
+              <span className="font-semibold text-[#766552]">social media visual identity</span>, from event
               announcements to sponsor highlights.
             </p>
             <ul className="list-inside list-disc space-y-1">
-              <li>Designed cohesive post templates for campaigns such as <span className="font-semibold text-[#8f7d69]">SnowENG Wonderland</span> and English Night countdowns.</li>
+              <li>Designed cohesive post templates for campaigns such as <span className="font-semibold text-[#766552]">SnowENG Wonderland</span> and English Night countdowns.</li>
               <li>Created sponsor spotlight posts to showcase collaborating brands and supporters.</li>
               <li>Balanced friendly, student-centered visuals with clear information hierarchy to drive event awareness and sign-ups.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Results:</span> during my term, Facebook followers reached <span className="font-semibold">3,612</span> and Instagram followers reached <span className="font-semibold">9,578</span>, with page-view counts of <span className="font-semibold">1,077</span> on Facebook and around <span className="font-semibold">13k</span> on Instagram.</li>
+              <li><span className="font-semibold text-[#766552]">Results:</span> during my term, Facebook followers reached <span className="font-semibold">3,612</span> and Instagram followers reached <span className="font-semibold">9,578</span>, with page-view counts of <span className="font-semibold">1,077</span> on Facebook and around <span className="font-semibold">13k</span> on Instagram.</li>
             </ul>
           </ContentCard>
 
@@ -97,13 +97,13 @@ const smm: FC = memo(() => {
             width={450}
           >
             <p>
-              At Skyline, I focused on <span className="font-semibold text-[#8f7d69]">Instagram Stories</span> that turned abstract topics—career planning, time management, and self-reflection—into swipeable, easy-to-digest content.
+              At Skyline, I focused on <span className="font-semibold text-[#766552]">Instagram Stories</span> that turned abstract topics—career planning, time management, and self-reflection—into swipeable, easy-to-digest content.
             </p>
             <ul className="list-inside list-disc space-y-1">
               <li>Produced interactive story series with quizzes and polls to keep students engaged from the first to the last slide.</li>
-              <li>Structured content around <span className="font-semibold text-[#8f7d69]">clear key takeaways</span> so students could quickly apply the tips to their own lives.</li>
+              <li>Structured content around <span className="font-semibold text-[#766552]">clear key takeaways</span> so students could quickly apply the tips to their own lives.</li>
               <li>Maintained a warm, editorial visual style aligned with Skyline&apos;s brand while keeping information concise.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Results:</span> Skyline&apos;s limited-time story missions each reached roughly <span className="font-semibold">2,000–2,600</span> accounts with strong completion and interaction.</li>
+              <li><span className="font-semibold text-[#766552]">Results:</span> Skyline&apos;s limited-time story missions each reached roughly <span className="font-semibold">2,000–2,600</span> accounts with strong completion and interaction.</li>
             </ul>
           </ContentCard>
 
@@ -114,13 +114,13 @@ const smm: FC = memo(() => {
             width={400}
           >
             <p>
-              For Cake Taiwan, I created <span className="font-semibold text-[#8f7d69]">Instagram Stories and event promotional materials</span> to support online talks and collaborations with study-abroad mentors.
+              For Cake Taiwan, I created <span className="font-semibold text-[#766552]">Instagram Stories and event promotional materials</span> to support online talks and collaborations with study-abroad mentors.
             </p>
             <ul className="list-inside list-disc space-y-1">
               <li>Designed story flows that clarified event topics—such as UK Master&apos;s application strategies—step by step.</li>
               <li>Highlighted key details (speaker intro, time, format, registration link) with bold CTA blocks to encourage sign-ups.</li>
               <li>Collaborated with other ambassadors to coordinate offline activities and share event recaps on social media.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Results:</span> hosted <span className="font-semibold">two online talks</span> promoted via Instagram, each attracting <span className="font-semibold">30+ participants</span>, turning social reach into actual event attendance.</li>
+              <li><span className="font-semibold text-[#766552]">Results:</span> hosted <span className="font-semibold">two online talks</span> promoted via Instagram, each attracting <span className="font-semibold">30+ participants</span>, turning social reach into actual event attendance.</li>
             </ul>
           </ContentCard>
 
@@ -132,13 +132,13 @@ const smm: FC = memo(() => {
             height={300}
           >
             <p>
-              As an Advantech Taiwan Campus Ambassador, I created <span className="font-semibold text-[#8f7d69]">Instagram posts, reels, and on-site event content</span> that showcase company culture and internship opportunities.
+              As an Advantech Taiwan Campus Ambassador, I created <span className="font-semibold text-[#766552]">Instagram posts, reels, and on-site event content</span> that showcase company culture and internship opportunities.
             </p>
             <ul className="list-inside list-disc space-y-1">
               <li>Shot and edited short interview-style reels and street interviews to introduce Advantech&apos;s programs in a friendly way.</li>
               <li>Helped host campus activities and info sessions, aligning on-site experience with online communication.</li>
               <li>Used carousels and captions to clearly explain program benefits while keeping a light, approachable tone for students.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Results:</span> key recruitment Instagram Reels achieved over <span className="font-semibold">8,000 views</span>, and I co-hosted on-campus events with <span className="font-semibold">100+ attendees</span>.</li>
+              <li><span className="font-semibold text-[#766552]">Results:</span> key recruitment Instagram Reels achieved over <span className="font-semibold">8,000 views</span>, and I co-hosted on-campus events with <span className="font-semibold">100+ attendees</span>.</li>
             </ul>
           </ContentCard>
         </div>

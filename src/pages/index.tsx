@@ -29,7 +29,7 @@ const Home: FC = memo(() => (
           </nav>
         </div>
       </header>
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Hero />
         <Portfolio />
         <Experience />

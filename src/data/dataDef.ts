@@ -85,7 +85,6 @@ export interface LinkItem {
 export interface PortfolioItem {
   title: string;
   indexTitle: string;
-  focus: string;
   description: string;
   url: string;
   image: string | StaticImageData;

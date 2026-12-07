@@ -71,9 +71,9 @@ const PsycheProject: FC = memo(() => {
           <ContentCard image={Marketing_Strategy} alt="Psyche marketing strategy slide" title="Positioning &amp; Go-to-Market Proposal">
             <p>We positioned Psyche as a way for bereaved users to revisit memories privately through a diary, a memory box, and a familiar voice. The go-to-market plan explored social channels and partnerships with funeral service providers.</p>
             <ul className="space-y-2">
-              <li><span className="font-semibold text-[#8f7d69]">Product Marketing:</span> Monthly updates to the question list to keep conversations fresh, fully customizable accounts to protect privacy, and added features like Diary and Memory Box to deepen engagement.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Social Media Marketing:</span> Official Facebook, Instagram, and Line@ accounts plus targeted ads to reach potential users online.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Cooperation Partners:</span> funeral service providers (as channel partners), psychotherapists (to refine customized replies), and influencers / KOLs who can share Psyche&apos;s story.</li>
+              <li><span className="font-semibold text-[#766552]">Product Marketing:</span> Monthly updates to the question list to keep conversations fresh, fully customizable accounts to protect privacy, and added features like Diary and Memory Box to deepen engagement.</li>
+              <li><span className="font-semibold text-[#766552]">Social Media Marketing:</span> Official Facebook, Instagram, and Line@ accounts plus targeted ads to reach potential users online.</li>
+              <li><span className="font-semibold text-[#766552]">Cooperation Partners:</span> funeral service providers (as channel partners), psychotherapists (to refine customized replies), and influencers / KOLs who can share Psyche&apos;s story.</li>
             </ul>
           </ContentCard>
 
@@ -96,10 +96,10 @@ const PsycheProject: FC = memo(() => {
           <ContentCard image={Fin_Plan} alt="Psyche financial plan pie charts" title="Financial Plan">
             <p>The initial funding plan focuses on building a minimum viable product and supporting early promotion. If the team secures venture capital, development can start immediately.</p>
             <ul className="space-y-2">
-              <li><span className="font-semibold text-[#8f7d69]">Personnel Costs:</span> The largest portion of the budget is reserved for core team members working on product design, AI models, and engineering.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Application Development & MVP:</span> Funds are allocated for building the first edition of the app, including backend infrastructure and model deployment.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Marketing & Advertising:</span> A dedicated share of the budget supports early-stage promotion and user acquisition.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Others:</span> Remaining costs cover operations and contingencies during the startup phase.</li>
+              <li><span className="font-semibold text-[#766552]">Personnel Costs:</span> The largest portion of the budget is reserved for core team members working on product design, AI models, and engineering.</li>
+              <li><span className="font-semibold text-[#766552]">Application Development & MVP:</span> Funds are allocated for building the first edition of the app, including backend infrastructure and model deployment.</li>
+              <li><span className="font-semibold text-[#766552]">Marketing & Advertising:</span> A dedicated share of the budget supports early-stage promotion and user acquisition.</li>
+              <li><span className="font-semibold text-[#766552]">Others:</span> Remaining costs cover operations and contingencies during the startup phase.</li>
             </ul>
           </ContentCard>
         </div>

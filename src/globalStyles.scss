@@ -337,6 +337,34 @@ li li {
   scroll-margin-block-start: 1rem;
 }
 
+.project-directory-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+}
+
+@media (min-width: 640px) {
+  .project-directory-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.project-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.35rem;
+}
+
+.project-skills li {
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.3rem;
+  background: #efe8df;
+  color: #54483e;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  list-style: none;
+}
+
 .project-thumbnail {
   display: flex;
   flex-direction: column;
@@ -350,6 +378,48 @@ li li {
 .project-thumbnail:hover {
   border-color: var(--portfolio-accent);
   color: var(--portfolio-accent);
+}
+
+.project-thumbnail-copy {
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.65rem 0.75rem 0.75rem;
+}
+
+.project-thumbnail-type {
+  color: var(--portfolio-accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.project-thumbnail-description {
+  color: var(--portfolio-muted);
+  font-size: var(--type-small);
+  line-height: 1.45;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 60;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  transform: translateY(calc(-100% - 1rem));
+  border-radius: 0.25rem;
+  background: #fffaf3;
+  color: #88432f;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  transform: none;
+  outline: 2px solid currentColor;
+}
+
+main[id="main-content"] ~ footer a:focus-visible,
+main[id="main-content"] :is(a, button):focus-visible {
+  outline: 2px solid #88432f;
+  outline-offset: 3px;
 }
 
 .portfolio-contact {
@@ -367,15 +437,26 @@ li li {
   line-height: 1.6;
 }
 
-.case-overview-context {
-  margin-bottom: 0.5rem;
+.case-overview .case-study-heading {
+  margin-bottom: 0.85rem;
+}
+
+.case-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0.65rem 1.5rem;
+}
+
+.case-facts dt {
   color: #88432f;
   font-size: 0.875rem;
   font-weight: 600;
 }
 
-.case-overview .case-study-heading {
-  margin-bottom: 0.5rem;
+.case-findings {
+  margin-top: 0.9rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid #e1d9ce;
 }
 
 .case-metrics {

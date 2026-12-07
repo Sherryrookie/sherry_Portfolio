@@ -8,11 +8,18 @@ import {portfolioItems, SectionId} from '../../data/data';
 
 const categories = ['Pricing & Analytics', 'Product & Growth Strategy', 'Brand & Digital Marketing'] as const;
 
+const ProjectSkills = ({skills}: {skills: string[]}) => (
+  <ul aria-label="Project skills" className="project-skills">
+    {skills.map(skill => <li key={skill}>{skill}</li>)}
+  </ul>
+);
+
 const Portfolio: FC = memo(() => {
   const [activeIndex, setActiveIndex] = useState(0);
   const {query} = useRouter();
   const count = portfolioItems.length;
   const project = portfolioItems[activeIndex];
+  const details = caseStudies[project.url];
 
   const move = (direction: -1 | 1) => {
     setActiveIndex(index => (index + direction + count) % count);
@@ -51,7 +58,7 @@ const Portfolio: FC = memo(() => {
 
       <article aria-label={`${activeIndex + 1} of ${count}`} aria-roledescription="slide" className="portfolio-slide" id="current-project">
         <Link
-          aria-label={`View project artifact for ${project.title}`}
+          aria-label={`Read case study for ${project.title}`}
           className="portfolio-project-image"
           href={`/${project.url}`}
           tabIndex={-1}>
@@ -61,15 +68,16 @@ const Portfolio: FC = memo(() => {
               className="object-contain"
               fill
               placeholder="blur"
-              sizes="(min-width: 1120px) 620px, (min-width: 768px) 56vw, 100vw"
+              sizes="(min-width: 1160px) 655px, (min-width: 768px) 56vw, 100vw"
               src={project.image}
             />
           </div>
         </Link>
         <div className="portfolio-project-copy">
-          <p className="portfolio-project-focus">{project.focus}</p>
+          <p className="portfolio-project-focus">{details.projectType}</p>
           <h3>{project.title}</h3>
           <p>{project.description}</p>
+          <ProjectSkills skills={details.skills} />
           <Link aria-label={`Read case study: ${project.title}`} className="portfolio-case-link" href={`/${project.url}`}>
             Read case study <span aria-hidden="true">↗</span>
           </Link>
@@ -80,17 +88,28 @@ const Portfolio: FC = memo(() => {
         {categories.map(category => (
           <section key={category}>
             <h3 className="mb-3 text-lg font-semibold">{category}</h3>
-            <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3">
-              {portfolioItems.filter(item => caseStudies[item.url].category === category).map(item => (
-                <li className="list-none" key={item.url}>
-                  <Link className="project-thumbnail" href={`/${item.url}`}>
-                    <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#efe8df]">
-                      <Image alt="" className="object-contain p-1" fill sizes="(min-width: 1120px) 275px, (min-width: 640px) 30vw, 45vw" src={item.image} />
-                    </div>
-                    <span className="px-3 py-2 text-sm font-semibold">{item.title} <span aria-hidden="true">↗</span></span>
-                  </Link>
-                </li>
-              ))}
+            <ul className="project-directory-grid">
+              {portfolioItems.filter(item => caseStudies[item.url].category === category).map(item => {
+                const study = caseStudies[item.url];
+                const titleId = `project-title-${item.url}`;
+                const descriptionId = `project-description-${item.url}`;
+
+                return (
+                  <li className="list-none" key={item.url}>
+                    <Link aria-describedby={descriptionId} aria-labelledby={titleId} className="project-thumbnail" href={`/${item.url}`}>
+                      <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#efe8df]">
+                        <Image alt="" className="object-contain p-1" fill sizes="(min-width: 1160px) 366px, (min-width: 640px) 32vw, (min-width: 440px) 45vw, 90vw" src={item.image} />
+                      </div>
+                      <div className="project-thumbnail-copy">
+                        <p className="project-thumbnail-type">{study.projectType}</p>
+                        <h4 className="text-sm font-semibold" id={titleId}>{item.title} <span aria-hidden="true">↗</span></h4>
+                        <p className="project-thumbnail-description" id={descriptionId}>{item.description}</p>
+                        <ProjectSkills skills={study.skills} />
+                      </div>
+                    </Link>
+                  </li>
+                );
+              })}
             </ul>
           </section>
         ))}

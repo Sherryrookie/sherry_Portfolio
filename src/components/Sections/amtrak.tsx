@@ -55,15 +55,12 @@ const AmtrakProject: FC = memo(() => {
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-28 lg:pb-14">
           <h1 className="case-study-title text-center">
-            Discovery Learning: Amtrak
+            Amtrak Creator Campaign Proposal
           </h1>
 
           <p className="mx-auto mt-5 max-w-4xl text-center text-base leading-8 text-[#5f564d] sm:text-lg">
-            This project present a <span className="font-semibold text-[#8f7d69]">refreshed digital marketing strategy for Amtrak</span> that
-            repositions the brand as an <span className="font-semibold text-[#8f7d69]">emotionally engaging, culturally relevant choice</span> for young,
-            mobile-first travelers. It explores how Amtrak can move beyond being seen as{' '}
-            <span className="font-semibold text-[#2e2822]">&quot;just transportation&quot;</span> and instead become part of Gen Z
-            and Millennials&apos; lifestyle, digital routines, and self-expression on social media.
+            A digital campaign proposal to make rail travel more relevant to younger travelers through creator videos,
+            rider stories, and a pilot measurement plan.
           </p>
 
           <div className="mx-auto mt-8 max-w-2xl rounded-[1.8rem] border border-[#e7ddd0] bg-[#fcf8f1] p-3 shadow-[0_18px_40px_rgba(81,61,38,0.06)]">
@@ -88,47 +85,42 @@ const AmtrakProject: FC = memo(() => {
         <div className="space-y-8 pb-12 sm:space-y-10 sm:pb-16 lg:pb-20">
           <CaseOverview project="amtrak" />
           <ContentCard image={Problem_Framing} alt="Amtrak Problem Framing Slide" title="Problem Framing">
-            <p>The strategy begins by identifying why Amtrak is underperforming in the travel consideration set for younger users:</p>
+            <p>The proposal starts with three hypotheses about why younger travelers may overlook Amtrak.</p>
             <ul className="list-inside list-disc space-y-2">
               <li>
-                <span className="font-semibold text-[#8f7d69]">Outdated Brand Image</span> — Amtrak is perceived as slow,
-                traditional, and out of sync with Gen Z lifestyles, which limits excitement and emotional connection to the brand.
+                <span className="font-semibold text-[#766552]">Outdated Brand Image</span> — Younger travelers may associate Amtrak with slow, traditional travel.
               </li>
               <li>
-                <span className="font-semibold text-[#8f7d69]">Low Digital Presence &amp; Discovery</span> — Train options are
-                rarely highlighted or recommended in travel apps and mapping tools, and Amtrak&apos;s social content footprint
-                remains relatively quiet and unremarkable.
+                <span className="font-semibold text-[#766552]">Low Digital Presence &amp; Discovery</span> — Younger travelers may encounter rail options less often in the apps and social channels they use to plan trips.
               </li>
               <li>
-                <span className="font-semibold text-[#8f7d69]">Lack of Social Proof or Cultural Relevance</span> — There is
-                little organic conversation or user-generated content around Amtrak, so the brand feels absent from the
-                cultural spaces where young people share trips and experiences.
+                <span className="font-semibold text-[#766552]">Lack of Social Proof or Cultural Relevance</span> — More rider-created stories could make train travel easier to picture and share.
               </li>
             </ul>
             <p>
-              These issues reveal a gap between the <span className="font-semibold text-[#8f7d69]">emotional, shareable journeys</span> Gen Z expects and the way
+              These issues reveal a gap between the <span className="font-semibold text-[#766552]">emotional, shareable journeys</span> Gen Z expects and the way
               Amtrak is currently represented online.
             </p>
           </ContentCard>
 
           <ContentCard image={Strategy} alt="Amtrak Strategy Slide" title="Strategy & Target Audience">
             <p>
-              To solve this gap, the strategy proposes a <span className="font-semibold text-[#8f7d69]">multi-layered digital campaign</span> that builds visibility,
+              To solve this gap, the strategy proposes a <span className="font-semibold text-[#766552]">multi-layered digital campaign</span> that builds visibility,
               emotion, and participation over time:
             </p>
             <ul className="list-inside list-disc space-y-2">
               <li>
-                <span className="font-semibold text-[#8f7d69]">Brand Face</span> — Establish a consistent, human-centered tone
+                <span className="font-semibold text-[#766552]">Brand Face</span> — Establish a consistent, human-centered tone
                 across social platforms, highlighting relatable stories, rider perspectives, and everyday moments on board to
                 strengthen emotional relatability and cultural relevance.
               </li>
               <li>
-                <span className="font-semibold text-[#8f7d69]">&quot;AMTRAK AMTRAK&quot; Hero Sound</span> — Launch an
+                <span className="font-semibold text-[#766552]">&quot;AMTRAK AMTRAK&quot; Hero Sound</span> — Launch an
                 original track inspired by viral audio trends, designed as a recognizable audio signature that encourages users
                 to create short-form videos about their own train stories.
               </li>
               <li>
-                <span className="font-semibold text-[#8f7d69]">Co-Create &amp; UGC Activation</span> — Encourage
+                <span className="font-semibold text-[#766552]">Co-Create &amp; UGC Activation</span> — Encourage
                 user-generated content through hashtags like <span className="font-semibold text-[#2e2822]">#TrainTok</span> and{' '}
                 <span className="font-semibold text-[#2e2822]">#MyAmtrakView</span>, focusing on the journey itself rather than
                 just the destination and turning riders into co-creators of the brand narrative.
@@ -136,20 +128,20 @@ const AmtrakProject: FC = memo(() => {
             </ul>
 
             <div className="pt-2">
-              <h3 className="mb-3 text-lg font-semibold text-[#8f7d69]">Target Audience (TA)</h3>
+              <h3 className="mb-3 text-lg font-semibold text-[#766552]">Target Audience (TA)</h3>
               <ul className="list-inside list-disc space-y-2">
                 <li>
-                  <span className="font-semibold text-[#8f7d69]">Gen Z and Younger Millennials (≈18–30)</span> — Highly active
+                  <span className="font-semibold text-[#766552]">Gen Z and Younger Millennials (≈18–30)</span> — Highly active
                   on TikTok, Instagram Reels, and other short-form video platforms, and responsive to trends, sounds, and visual
                   aesthetics.
                 </li>
                 <li>
-                  <span className="font-semibold text-[#8f7d69]">Urban, Car-Light Travelers</span> — Students and young
+                  <span className="font-semibold text-[#766552]">Urban, Car-Light Travelers</span> — Students and young
                   professionals who rely on public transport and are open to trains as a convenient and sustainable alternative
                   to driving or flying short distances.
                 </li>
                 <li>
-                  <span className="font-semibold text-[#8f7d69]">Experience-Driven Leisure Travelers</span> — People who value
+                  <span className="font-semibold text-[#766552]">Experience-Driven Leisure Travelers</span> — People who value
                   scenic routes, weekend getaways, and &quot;slow travel,&quot; and who see the journey itself as
                   content-worthy—something to document, curate, and share with their social circles.
                 </li>
@@ -160,27 +152,27 @@ const AmtrakProject: FC = memo(() => {
           <ContentCard image={Creative_Idea} alt="Amtrak Creative Idea Slide" title="Creative Idea">
             <p>
               The campaign is unified by a central creative platform:{' '}
-              <span className="font-semibold text-[#8f7d69]">&quot;More Than a Ride. It&apos;s Your Storyline.&quot;</span>
+              <span className="font-semibold text-[#766552]">&quot;More Than a Ride. It&apos;s Your Storyline.&quot;</span>
             </p>
             <ul className="list-inside list-disc space-y-2">
               <li>
-                <span className="font-semibold text-[#8f7d69]">Reframing Train Travel for Gen Z</span> — Position train
+                <span className="font-semibold text-[#766552]">Reframing Train Travel for Gen Z</span> — Position train
                 journeys as stages for self-expression and identity-building, where travelers capture aesthetics, moods, and
                 memories rather than simply commuting from point A to B.
               </li>
               <li>
-                <span className="font-semibold text-[#8f7d69]">From Transport to Trend</span> — Integrate Amtrak into digital
+                <span className="font-semibold text-[#766552]">From Transport to Trend</span> — Integrate Amtrak into digital
                 routines—playlists, vlogs, TikToks, Reels—so taking the train becomes a lifestyle choice that feels modern,
                 photogenic, and socially rewarding.
               </li>
               <li>
-                <span className="font-semibold text-[#8f7d69]">Emotion-Powered Brand Identity</span> — Highlight the feelings
+                <span className="font-semibold text-[#766552]">Emotion-Powered Brand Identity</span> — Highlight the feelings
                 associated with rail travel (calm, cinematic views, time to think or create) and frame Amtrak as an experience
                 people want to show and talk about, not just a ticket they purchase.
               </li>
             </ul>
             <p>
-              This big idea transforms Amtrak into a <span className="font-semibold text-[#8f7d69]">platform for personal stories and creative expression</span>,
+              This big idea transforms Amtrak into a <span className="font-semibold text-[#766552]">platform for personal stories and creative expression</span>,
               elevating the brand&apos;s relevance among young audiences.
             </p>
           </ContentCard>

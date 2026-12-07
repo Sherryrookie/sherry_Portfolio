@@ -169,9 +169,8 @@ export const skills: SkillGroup[] = [
 export const portfolioItems: PortfolioItem[] = [
   {
     title: "Streaming Pricing & Packaging",
-    description: `Price accounted for 42% of model-estimated importance in streaming plan choice.`,
+    description: `Modeled streaming-plan choices and proposed an entry-price test.`,
     indexTitle: "Streaming",
-    focus: "Pricing Research",
     url: "Netflix",
     image: porfolionetflix,
     tech: "Python, Vibe Coding, Tableau, Conjoint Analysis, Market Share Analysis",
@@ -188,9 +187,8 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     title: "Psyche Product Strategy",
-    description: `Co-founded a grief-support concept and used customer research to guide its positioning.`,
+    description: `Used customer research to position a grief-support concept I co-founded.`,
     indexTitle: "Psyche",
-    focus: "Customer Research & Positioning",
     url: "psyche",
     image: porfoliopsyche,
     tech: "Python、Product Strategy, Marketing Strategy",
@@ -207,9 +205,8 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     title: "Apple Pricing Strategies",
-    description: `Studied what helps Apple sustain premium iPhone prices.`,
+    description: `Used survey data to inform iPhone upgrade pricing and service bundles.`,
     indexTitle: "Apple",
-    focus: "Pricing Strategy",
     url: "Apple",
     image: porfolioapple,
     tech: "Python, Vibe Coding, Survey Design, Data Visualization",
@@ -226,9 +223,8 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     title: "Amtrak | Creator Campaign Proposal",
-    description: `Proposed a creator-led campaign to reach younger travelers.`,
+    description: `Proposed a creator campaign to put rail travel on younger travelers’ shortlist.`,
     indexTitle: "Amtrak",
-    focus: "Campaign Proposal",
     url: "amtrak",
     image: porfolioamtrak,
     tech: "Social Media Marketing, Icon Design",
@@ -245,9 +241,8 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     title: "Del Monte | Brand Repositioning Proposal",
-    description: `Proposed a new role for Del Monte in the everyday pantry.`,
+    description: `Proposed pantry positioning for everyday meals and emergency preparedness.`,
     indexTitle: "Del Monte",
-    focus: "Brand Positioning Proposal",
     url: "DelMonte",
     image: porfoliodelmonte,
     tech: "Segamentation, Positioning, Communication Strategy",
@@ -264,9 +259,8 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     title: "Realworld.co | Positioning Proposal",
-    description: `Proposed a clearer position for Realworld as a guide to adult responsibilities.`,
+    description: `Proposed clearer product messaging and a signup flow that builds trust.`,
     indexTitle: "Realworld.co",
-    focus: "Product Positioning Proposal",
     url: "realworld",
     image: porfoliorealworld,
     tech: "Digital Marketing, Creator Strategy, Growth Planning",
@@ -284,9 +278,8 @@ export const portfolioItems: PortfolioItem[] = [
 
   {
     title: "ABD Architects | Paid Search Audit",
-    description: `Audited Google Ads and found a gap in lead tracking.`,
+    description: `Found gaps in lead tracking and local targeting through a Google Ads audit.`,
     indexTitle: "ABD Architects",
-    focus: "Paid Search & Measurement",
     url: "ABDarchitects",
     image: porfoliosabd,
     tech: "Search/GTM Planning, Google Ads Analysis, UI Design",
@@ -295,17 +288,12 @@ export const portfolioItems: PortfolioItem[] = [
         text: "Slides",
         href: "https://drive.google.com/file/d/1ojzUmSkbIF-RFNZIM8-e89MXfYNFOO01/view?usp=drive_link",
       },
-      {
-        text: "Full Report",
-        href: "https://drive.google.com/file/d/1k-332y9As1a4OtDon41wXjDuLBef4gkd/view?usp=sharing",
-      },
     ],
   },
   {
     title: "Undergrad Social Media Marketing",
-    description: `Created social campaigns for university associations and brands.`,
+    description: `Produced social content and promoted live events for students and brands.`,
     indexTitle: "Social Media",
-    focus: "Content & Campaigns",
     url: "smm",
     image: porfoliosmm,
     tech: "Content Strategy, Social Media Marketing, Visual Design",

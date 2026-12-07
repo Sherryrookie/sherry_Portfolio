@@ -13,7 +13,7 @@ const AppleFrame = ({children}: {children: React.ReactNode}) => {
         <span className="h-3 w-3 rounded-full bg-[#febc2e]" />
         <span className="h-3 w-3 rounded-full bg-[#28c840]" />
       </div>
-      <div className="p-4">{children}</div>
+      <div className="p-1 sm:p-4">{children}</div>
     </div>
   );
 };
@@ -103,9 +103,9 @@ const Netflix: FC = memo(() => {
           </ContentCard>
 
           <div className="w-full overflow-hidden rounded-[1.8rem] border border-[#e7ddd0] bg-[#fcf8f1] shadow-[0_12px_30px_rgba(81,61,38,0.05)]">
-            <div className="p-5 sm:p-6 md:p-7">
+            <div className="p-2 sm:p-6 md:p-7">
               <AppleFrame>
-                <div className="w-full rounded-[1.15rem] border border-[#ebe2d7] bg-white p-2 sm:p-3">
+                <div className="w-full rounded-[1.15rem] border border-[#ebe2d7] bg-white sm:p-3">
                   <DashboardEmbed />
                 </div>
               </AppleFrame>
@@ -116,8 +116,8 @@ const Netflix: FC = memo(() => {
 
               <div className="space-y-4 text-[15px] leading-8 text-[#5f564d] sm:text-base">
                 <p>
-                  The analysis showed that <span className="font-semibold text-[#8f7d69]">price is the strongest driver</span>{' '}
-                  of plan choice, contributing about <span className="font-semibold text-[#8f7d69]">42%</span> of total
+                  The analysis showed that <span className="font-semibold text-[#766552]">price is the strongest driver</span>{' '}
+                  of plan choice, contributing about <span className="font-semibold text-[#766552]">42%</span> of total
                   importance, followed by <span className="font-semibold">brand (27%)</span> and
                   <span className="font-semibold"> simultaneous screens (21%)</span>. Compared with those
                   factors, ads and unique offerings had a much smaller effect on consumer choice.
@@ -126,7 +126,7 @@ const Netflix: FC = memo(() => {
                 <p>
                   To make the results easier to use, I turned the model into an interactive dashboard.
                   By adjusting parameters like
-                  <span className="font-semibold text-[#8f7d69]"> price, screens, ads, and feature combinations</span>,
+                  <span className="font-semibold text-[#766552]"> price, screens, ads, and feature combinations</span>,
                   users can explore how different plan designs change simulated choice share and
                   better understand the competitive trade-offs between streaming services. In the
                   baseline simulation, <span className="font-semibold">Amazon Prime Video led at 37.23%</span>,

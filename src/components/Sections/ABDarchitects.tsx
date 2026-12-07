@@ -85,17 +85,17 @@ const About: FC = memo(() => {
           <ContentCard title="Project Scope & Key Deliverables">
             <ul className="space-y-4">
               <li>
-                <span className="font-semibold text-[#8f7d69]">Campaign & Channel Audit:</span> Review of ABD
+                <span className="font-semibold text-[#766552]">Campaign & Channel Audit:</span> Review of ABD
                 Architects&apos; 2022 Google Ads campaign and current digital presence across search, website, and
                 social touchpoints.
               </li>
               <li>
-                <span className="font-semibold text-[#8f7d69]">AECCC Diagnosis:</span> Use the{' '}
-                <span className="font-semibold text-[#8f7d69]">Access / Engage / Customize / Connect / Complement</span>{' '}
+                <span className="font-semibold text-[#766552]">AECCC Diagnosis:</span> Use the{' '}
+                <span className="font-semibold text-[#766552]">Access / Engage / Customize / Connect / Complement</span>{' '}
                 framework to identify strengths and gaps.
               </li>
               <li>
-                <span className="font-semibold text-[#8f7d69]">Strategic Revisions:</span> Translate findings
+                <span className="font-semibold text-[#766552]">Strategic Revisions:</span> Translate findings
                 into tracking, landing page, keyword, and branding actions.
               </li>
             </ul>
@@ -107,18 +107,18 @@ const About: FC = memo(() => {
             title="Google Ads &amp; Conversion Tracking Diagnosis"
           >
             <div>
-              <h3 className="mb-3 text-lg font-semibold text-[#8f7d69]">AECCC Diagnosis</h3>
+              <h3 className="mb-3 text-lg font-semibold text-[#766552]">AECCC Diagnosis</h3>
               <ul className="list-inside list-disc space-y-2">
-                <li><span className="font-semibold text-[#8f7d69]">Access:</span> Google Ads visibility in <span className="font-semibold">MI &amp; OH</span>, missing verified social pages.</li>
-                <li><span className="font-semibold text-[#8f7d69]">Engage:</span> Strong visuals but weak storytelling.</li>
-                <li><span className="font-semibold text-[#8f7d69]">Customize:</span> Basic segmentation, low local relevance.</li>
-                <li><span className="font-semibold text-[#8f7d69]">Connect:</span> No conversion tracking or remarketing.</li>
-                <li><span className="font-semibold text-[#8f7d69]">Complement:</span> Missing social presence + brand confusion.</li>
+                <li><span className="font-semibold text-[#766552]">Access:</span> Google Ads visibility in <span className="font-semibold">MI &amp; OH</span>, missing verified social pages.</li>
+                <li><span className="font-semibold text-[#766552]">Engage:</span> Strong visuals but weak storytelling.</li>
+                <li><span className="font-semibold text-[#766552]">Customize:</span> Basic segmentation, low local relevance.</li>
+                <li><span className="font-semibold text-[#766552]">Connect:</span> No conversion tracking or remarketing.</li>
+                <li><span className="font-semibold text-[#766552]">Complement:</span> Missing social presence + brand confusion.</li>
               </ul>
             </div>
 
             <div className="pt-2">
-              <h3 className="mb-3 text-lg font-semibold text-[#8f7d69]">Main Weaknesses</h3>
+              <h3 className="mb-3 text-lg font-semibold text-[#766552]">Main Weaknesses</h3>
               <ul className="list-inside list-disc space-y-2">
                 <li>No conversion tracking implemented.</li>
                 <li>Weak storytelling in ads/creatives.</li>
@@ -134,11 +134,11 @@ const About: FC = memo(() => {
           >
             <p>Based on the AECCC review, the strategy focuses on tracking, targeting, and a consistent brand presence.</p>
             <ol className="list-inside list-decimal space-y-2">
-              <li><span className="font-semibold text-[#8f7d69]">Launch verified LinkedIn & Instagram:</span> Build official ABD Architects Michigan pages and link to the website.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Add conversion tracking:</span> Enable form tracking + retargeting.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Redesign landing page:</span> Better hierarchy, stronger CTAs, integrate AI chatbot.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Geo-specific long-tail keywords:</span> e.g., “commercial architect Detroit MI”.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Strengthen branding consistency:</span> Align creatives, landing pages, and socials.</li>
+              <li><span className="font-semibold text-[#766552]">Launch verified LinkedIn & Instagram:</span> Build official ABD Architects Michigan pages and link to the website.</li>
+              <li><span className="font-semibold text-[#766552]">Add conversion tracking:</span> Enable form tracking + retargeting.</li>
+              <li><span className="font-semibold text-[#766552]">Redesign landing page:</span> Better hierarchy, stronger CTAs, integrate AI chatbot.</li>
+              <li><span className="font-semibold text-[#766552]">Geo-specific long-tail keywords:</span> e.g., “commercial architect Detroit MI”.</li>
+              <li><span className="font-semibold text-[#766552]">Strengthen branding consistency:</span> Align creatives, landing pages, and socials.</li>
             </ol>
           </ContentCard>
         </div>

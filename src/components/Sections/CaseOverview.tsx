@@ -4,18 +4,29 @@ import {caseStudies} from '../../data/caseStudies';
 
 const CaseOverview: FC<{project: string}> = memo(({project}) => {
   const details = caseStudies[project];
+  const facts = [
+    {label: 'Project type', value: details.projectType},
+    {label: 'Individual contribution', value: details.contribution},
+    {label: 'Methodology', value: details.methodology},
+    {label: 'Tools & sources', value: details.tools},
+  ];
 
   return (
-    <section aria-label="Case study at a glance" className="case-overview">
-      <p className="case-overview-context">{details.context}</p>
-      <h2 className="case-study-heading">Executive Summary</h2>
-      <p>{details.summary}</p>
-      {details.role && (
-        <div className="mt-4">
-          <h3 className="font-semibold">My Role</h3>
-          <p>{details.role}</p>
-        </div>
-      )}
+    <section aria-labelledby="project-at-a-glance" className="case-overview">
+      <h2 className="case-study-heading" id="project-at-a-glance">Project at a Glance</h2>
+      <dl className="case-facts">
+        {facts.map(({label, value}) => (
+          <div key={label}>
+            <dt>{label}</dt>
+            <dd>{value}</dd>
+          </div>
+        ))}
+      </dl>
+
+      <div className="case-findings">
+        <h3 className="font-semibold">Key findings</h3>
+        <p>{details.findings}</p>
+      </div>
       {details.metrics && (
         <dl className="case-metrics">
           {details.metrics.map(({value, label}) => (

@@ -56,11 +56,11 @@ const Apple: FC = memo(() => {
 
           <p className="mx-auto mt-5 max-w-3xl text-center text-base leading-8 text-[#5f564d] sm:text-lg">
             A pricing strategy project that examines how Apple sustains
-            <span className="font-semibold text-[#8f7d69]"> premium iPhone pricing</span>
+            <span className="font-semibold text-[#766552]"> premium iPhone pricing</span>{' '}
             in a mature and highly competitive smartphone market. The analysis combines
-            <span className="font-semibold text-[#8f7d69]"> original survey evidence</span>
+            <span className="font-semibold text-[#766552]"> original survey evidence</span>{' '}
             with
-            <span className="font-semibold text-[#8f7d69]"> financial-statement validation</span>
+            <span className="font-semibold text-[#766552]"> financial-statement validation</span>{' '}
             to understand how brand, versioning, and ecosystem economics reinforce Apple&apos;s
             pricing power.
           </p>
@@ -102,14 +102,14 @@ const Apple: FC = memo(() => {
                 <p>
                   The survey measured willingness to pay, upgrade thresholds, switching behavior,
                   and ecosystem attachment. A total of
-                  <span className="font-semibold text-[#8f7d69]"> 37 valid responses</span>
+                  <span className="font-semibold text-[#766552]"> 37 valid responses</span>{' '}
                   were analyzed, with the sample largely skewed toward iPhone users, making the
                   findings especially useful for understanding the installed Apple user base.
                 </p>
 
                 <p>
                   The first result image highlights two major findings. On the left,
-                  <span className="font-semibold"> brand reputation and status</span>
+                  <span className="font-semibold"> brand reputation and status</span>{' '}
                   was selected more often than price as a key purchase driver, with a selection
                   rate of about <span className="font-semibold">0.622</span> versus
                   <span className="font-semibold"> 0.541</span> for price. On the right,
@@ -141,9 +141,9 @@ const Apple: FC = memo(() => {
 
                 <p>
                   For storage upgrades, most respondents accepted a
-                  <span className="font-semibold text-[#8f7d69]"> $0-$200</span>
+                  <span className="font-semibold text-[#766552]"> $0-$200</span>{' '}
                   price gap; for a
-                  <span className="font-semibold text-[#8f7d69]"> Standard to Pro</span>
+                  <span className="font-semibold text-[#766552]"> Standard to Pro</span>{' '}
                   upgrade, most responses clustered below
                   <span className="font-semibold"> $300</span>. These step-like thresholds imply
                   that Apple&apos;s lineup works as a pricing architecture, not just a product
@@ -166,9 +166,9 @@ const Apple: FC = memo(() => {
 
             <p>
               The survey and financial context suggest three hypotheses about Apple&apos;s pricing power, which would require further research to test:
-              <span className="font-semibold text-[#8f7d69]"> premium signaling</span>,
-              <span className="font-semibold text-[#8f7d69]"> ecosystem lock-in</span>, and
-              <span className="font-semibold text-[#8f7d69]"> nonlinear versioning</span>. This
+              <span className="font-semibold text-[#766552]"> premium signaling</span>,
+              <span className="font-semibold text-[#766552]"> ecosystem lock-in</span>, and
+              <span className="font-semibold text-[#766552]"> nonlinear versioning</span>. This
               combination allows Apple to maintain high reference prices while using storage tiers,
               Pro models, and high-margin Services to grow profitability without falling into
               price-war dynamics.
@@ -178,7 +178,7 @@ const Apple: FC = memo(() => {
           <ContentCard title="Managerial Implications">
             <p>
               The strongest implication is that Apple should continue a
-              <span className="font-semibold text-[#8f7d69]"> disciplined premium-pricing strategy</span>
+              <span className="font-semibold text-[#766552]"> disciplined premium-pricing strategy</span>{' '}
               rather than broad-based discounting. The report recommends maintaining flagship
               pricing while strengthening segmentation, expanding Services bundling, and avoiding
               promotions that could lower consumers&apos; internal reference prices over time.

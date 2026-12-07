@@ -76,8 +76,8 @@ const DelMonteProject: FC = memo(() => {
 
 
           <p className="mx-auto mt-5 max-w-3xl text-center text-base leading-8 text-[#5f564d] sm:text-lg">
-            <span className="font-semibold text-[#8f7d69]">This project</span> repositions{' '}
-            <span className="font-semibold text-[#8f7d69]">Del Monte</span> from a traditional canned food brand to a{' '}
+            <span className="font-semibold text-[#766552]">This project</span> repositions{' '}
+            <span className="font-semibold text-[#766552]">Del Monte</span> from a traditional canned food brand to a{' '}
             <span className="font-semibold text-[#2e2822]">smart, modern pantry essential</span>. By linking{' '}
             <span className="font-semibold">everyday cooking</span> with{' '}
             <span className="font-semibold">emergency preparedness</span>, the campaign reframes canned fruits and
@@ -114,7 +114,7 @@ const DelMonteProject: FC = memo(() => {
             title="Problem Framing"
           >
             <p>
-              <span className="font-semibold text-[#8f7d69]">Del Monte</span> faces both{' '}
+              <span className="font-semibold text-[#766552]">Del Monte</span> faces both{' '}
               <span className="font-semibold">perception</span> and{' '}
               <span className="font-semibold">structural challenges</span> in the U.S. canned food market.
             </p>
@@ -134,16 +134,16 @@ const DelMonteProject: FC = memo(() => {
             title="Creative Strategy & Target Audience"
           >
             <div className="space-y-3">
-              <h3 className="text-lg font-semibold text-[#8f7d69]">Target Audience (TA)</h3>
+              <h3 className="text-lg font-semibold text-[#766552]">Target Audience (TA)</h3>
               <ul className="list-inside list-disc space-y-2">
                 <li>
-                  <span className="font-semibold text-[#8f7d69]">Primary:</span>{' '}
-                  <span className="font-semibold text-[#8f7d69]">Millennial and Gen Z consumers (ages 18–40)</span>
+                  <span className="font-semibold text-[#766552]">Primary:</span>{' '}
+                  <span className="font-semibold text-[#766552]">Millennial and Gen Z consumers (ages 18–40)</span>
                   —health-conscious, convenience-seeking young professionals and families who care about{' '}
                   <span className="font-semibold">nutrition, sustainability, and time-saving solutions</span>.
                 </li>
                 <li>
-                  <span className="font-semibold text-[#8f7d69]">Secondary:</span>{' '}
+                  <span className="font-semibold text-[#766552]">Secondary:</span>{' '}
                   <span className="font-semibold">
                     Households in disaster-prone regions (e.g., Gulf Coast, Southeast U.S., California)
                   </span>
@@ -152,7 +152,7 @@ const DelMonteProject: FC = memo(() => {
                 </li>
                 <li>
                   Emotional hook:{' '}
-                  <span className="font-semibold text-[#8f7d69]">
+                  <span className="font-semibold text-[#766552]">
                     “Garden Quality, Guaranteed – even when the lights go out.”
                   </span>
                 </li>
@@ -160,7 +160,7 @@ const DelMonteProject: FC = memo(() => {
             </div>
 
             <div className="pt-2">
-              <h3 className="mb-3 text-lg font-semibold text-[#8f7d69]">Creative Strategy & Big Idea</h3>
+              <h3 className="mb-3 text-lg font-semibold text-[#766552]">Creative Strategy & Big Idea</h3>
               <ul className="list-inside list-disc space-y-2">
                 <li>
                   Core tension:{' '}
@@ -172,19 +172,19 @@ const DelMonteProject: FC = memo(() => {
                   less healthy or overly processed.
                 </li>
                 <li>
-                  Reframe <span className="font-semibold text-[#8f7d69]">Del Monte</span> as an{' '}
-                  <span className="font-semibold text-[#8f7d69]">“Intelligent Kitchen Partner”</span> that combines{' '}
+                  Reframe <span className="font-semibold text-[#766552]">Del Monte</span> as an{' '}
+                  <span className="font-semibold text-[#766552]">“Intelligent Kitchen Partner”</span> that combines{' '}
                   <span className="font-semibold">wholesome quality</span> with{' '}
                   <span className="font-semibold text-[#2e2822]">reliable preparedness</span>, suitable for both{' '}
                   <span className="font-semibold">everyday meals</span> and{' '}
                   <span className="font-semibold">unexpected events</span>.
                 </li>
                 <li>
-                  Use a <span className="font-semibold text-[#8f7d69]">“D-Day / disaster-preparedness”</span> themed
+                  Use a <span className="font-semibold text-[#766552]">“D-Day / disaster-preparedness”</span> themed
                   campaign where a giant Del Monte can becomes a{' '}
                   <span className="font-semibold text-[#2e2822]">symbol of protection</span> in crisis moments—mixing
                   humor with urgency and ending with the message that{' '}
-                  <span className="font-semibold text-[#8f7d69]">
+                  <span className="font-semibold text-[#766552]">
                     “Del Monte is something every household should have on standby.”
                   </span>
                 </li>
@@ -203,7 +203,7 @@ const DelMonteProject: FC = memo(() => {
             title="Marketing Mix (4P)"
           >
             <p>
-              <span className="font-semibold text-[#8f7d69]">Product:</span> Del Monte is positioned as a{' '}
+              <span className="font-semibold text-[#766552]">Product:</span> Del Monte is positioned as a{' '}
               <span className="font-semibold">versatile pantry staple</span> that works for both{' '}
               <span className="font-semibold">everyday meals</span> and{' '}
               <span className="font-semibold text-[#2e2822]">emergency situations</span>—nutritious, shelf-stable,
@@ -211,20 +211,20 @@ const DelMonteProject: FC = memo(() => {
             </p>
 
             <p>
-              <span className="font-semibold text-[#8f7d69]">Price:</span> Rather than competing as the cheapest option,
+              <span className="font-semibold text-[#766552]">Price:</span> Rather than competing as the cheapest option,
               the brand emphasizes <span className="font-semibold">value over time</span>: long shelf life, reduced food
               waste, and reliable quality that justify a slightly higher price point.
             </p>
 
             <p>
-              <span className="font-semibold text-[#8f7d69]">Promotion:</span> The campaign combines{' '}
+              <span className="font-semibold text-[#766552]">Promotion:</span> The campaign combines{' '}
               <span className="font-semibold">emotional storytelling</span> and{' '}
               <span className="font-semibold">practical education</span>—from preparedness-themed films and YouTube
               content to recipe demos and creator partnerships that normalize canned goods in modern cooking.
             </p>
 
             <p>
-              <span className="font-semibold text-[#8f7d69]">Place:</span> Focus on strong visibility in{' '}
+              <span className="font-semibold text-[#766552]">Place:</span> Focus on strong visibility in{' '}
               <span className="font-semibold">major supermarkets</span> and{' '}
               <span className="font-semibold">online grocery platforms</span>, with seasonal or{' '}
               <span className="font-semibold text-[#2e2822]">“emergency prep” displays</span> reinforcing Del

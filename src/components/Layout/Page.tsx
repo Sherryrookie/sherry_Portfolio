@@ -47,6 +47,7 @@ const Page: NextPage<PropsWithChildren<HomepageMeta>> = memo(
           <meta name="twitter:description" content={pageDescription} />
           <meta name="twitter:image" content={socialImage} />
         </Head>
+        <a className="skip-link" href="#main-content">Skip to main content</a>
         {children}
       </>
     );
