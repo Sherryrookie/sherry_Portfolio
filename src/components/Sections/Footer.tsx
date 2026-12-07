@@ -1,22 +1,44 @@
+import Link from 'next/link';
+import {useRouter} from 'next/router';
 import {FC, memo} from 'react';
 
+import {portfolioItems, SectionId} from '../../data/data';
 import Socials from '../Socials';
 
 const currentYear = new Date().getFullYear();
 
-const Footer: FC = memo(() => (
-  <footer className="bg-[#fffaf3] px-4 pb-8 pt-6 sm:px-8 sm:pb-10">
-    <div className="mx-auto max-w-6xl overflow-hidden rounded-[1.8rem] border border-[#e6ddd0] bg-[#fcf8f1] px-6 py-8 shadow-[0_10px_24px_rgba(98,82,59,0.04)] sm:px-8 sm:py-10">
-      <div className="flex flex-col items-center gap-y-5 text-center">
-        <div className="flex gap-x-4 text-[#6a6258]">
+const Footer: FC = memo(() => {
+  const {pathname} = useRouter();
+  const project = portfolioItems.find(item => pathname === `/${item.url}`);
+
+  return (
+    <footer className="bg-[#fffaf3] px-4 pb-8 pt-6 sm:px-8 sm:pb-10">
+      <div className="mx-auto max-w-6xl border-t border-[#e6ddd0]">
+        <div className="flex flex-wrap items-start justify-between gap-x-6 gap-y-3 py-5">
+          <Link
+            className="text-sm font-semibold text-[#3c342c] underline underline-offset-4"
+            href={{pathname: '/', query: project ? {project: project.url} : undefined, hash: SectionId.Portfolio}}>
+            ← Back to Selected Work
+          </Link>
+          {project?.link && (
+            <nav aria-label="Project materials" className="flex flex-wrap gap-x-4 gap-y-2">
+              {project.link.map(({href, text}) => (
+                <a className="text-sm text-[#54483e] underline underline-offset-4" href={href} key={href} rel="noreferrer" target="_blank">
+                  {text}
+                </a>
+              ))}
+            </nav>
+          )}
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#e6ddd0] pt-4 text-sm text-[#61564b]">
+          <span>© {currentYear} Sherry Hsu</span>
           <Socials />
         </div>
-
-        <span className="text-sm text-[#7b746b]">© Copyright {currentYear} Sherry Hsu</span>
       </div>
-    </div>
-  </footer>
-));
+    </footer>
+  );
+});
 
 Footer.displayName = 'Footer';
+
 export default Footer;

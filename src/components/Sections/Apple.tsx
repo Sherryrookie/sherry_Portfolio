@@ -33,7 +33,7 @@ const ContentCard = ({
   return (
     <div className="w-full overflow-hidden rounded-[1.8rem] border border-[#e7ddd0] bg-[#fcf8f1] shadow-[0_12px_30px_rgba(81,61,38,0.05)]">
       <div className="p-5 sm:p-6 md:p-7">
-        <h2 className="mb-4 text-2xl font-semibold tracking-[-0.03em] text-[#26211c] sm:text-3xl">
+        <h2 className="case-study-heading">
           {title}
         </h2>
         <div className="space-y-4 text-[15px] leading-8 text-[#5f564d] sm:text-base">
@@ -49,7 +49,7 @@ const Apple: FC = memo(() => {
     <Section className="bg-[#f7f2e8] text-[#1f1f1f]" sectionId={SectionId.None}>
       <div className="mx-auto w-full max-w-[1500px] px-4 sm:px-6 lg:px-8">
         <div className="pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-28 lg:pb-14">
-          <h1 className="text-center text-[34px] font-medium leading-[1.05] tracking-[0.04em] text-[#7f6d5d] sm:text-[44px] md:text-[56px]">
+          <h1 className="case-study-title text-center">
             Apple iPhone Pricing Strategy
           </h1>
 
@@ -92,7 +92,7 @@ const Apple: FC = memo(() => {
                 alt="Apple pricing survey results showing purchase drivers and switching threshold"
               />
 
-              <h2 className="mb-4 text-2xl font-semibold tracking-[-0.03em] text-[#26211c] sm:text-3xl">
+              <h2 className="case-study-heading">
                 Survey Design and Results
               </h2>
 
@@ -126,7 +126,7 @@ const Apple: FC = memo(() => {
                 alt="Apple pricing survey results showing storage upgrade and standard-to-pro upgrade thresholds"
               />
 
-              <h2 className="mb-4 text-2xl font-semibold tracking-[-0.03em] text-[#26211c] sm:text-3xl">
+              <h2 className="case-study-heading">
                 Upgrade Thresholds and Pricing Architecture
               </h2>
 

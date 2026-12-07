@@ -10,6 +10,7 @@ export default function Document() {
     <Html lang="en">
       <Head>
         <meta charSet="utf-8" />
+        <link as="font" crossOrigin="anonymous" href="/fonts/dm-sans-latin.woff2" rel="preload" type="font/woff2" />
         {/* google translate breaks react:
           - https://github.com/facebook/react/issues/11538
           - https://bugs.chromium.org/p/chromium/issues/detail?id=872770 */}

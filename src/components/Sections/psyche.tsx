@@ -46,7 +46,7 @@ const ContentCard = ({
     <div className="overflow-hidden rounded-[1.8rem] border border-[#e7ddd0] bg-[#fcf8f1] shadow-[0_12px_30px_rgba(81,61,38,0.05)]">
       <div className="p-5 sm:p-6 md:p-7">
         {image && alt && <SingleImageFrame image={image} alt={alt} />}
-        <h2 className="mb-4 text-2xl font-semibold tracking-[-0.03em] text-[#26211c] sm:text-3xl">{title}</h2>
+        <h2 className="case-study-heading">{title}</h2>
         <div className="space-y-4 text-[15px] leading-8 text-[#5f564d] sm:text-base">{children}</div>
       </div>
     </div>
@@ -58,17 +58,34 @@ const PsycheProject: FC = memo(() => {
     <Section className="bg-[#f7f2e8] text-[#1f1f1f]" sectionId={SectionId.None}>
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-28 lg:pb-14">
-          <h1 className="text-center text-[34px] font-medium leading-[1.05] tracking-[0.04em] text-[#7f6d5d] sm:text-[44px] md:text-[56px]">
-            AI Chatbot: Psyche
+          <h1 className="case-study-title text-center">
+            Psyche | Customer Research &amp; Product Strategy
           </h1>
 
           <p className="mx-auto mt-5 max-w-2xl text-center text-base leading-8 text-[#5f564d] sm:text-lg">
-            A grief-support AI application that uses personalized dialogue and voice reproduction to accompany
-            bereaved users, helping them process emotions through safe, private conversations.
+            As co-founder and Chief Marketing Officer, I conducted user research and developed the
+            marketing strategy for an early-stage grief-support product concept. Our team placed third at APEC YIE.
           </p>
         </div>
 
         <div className="space-y-8 pb-12 sm:space-y-10 sm:pb-16 lg:pb-20">
+          <ContentCard image={Marketing_Strategy} alt="Psyche marketing strategy slide" title="Positioning &amp; Go-to-Market Proposal">
+            <p>We positioned Psyche as a way for bereaved users to revisit memories privately through a diary, a memory box, and a familiar voice. The go-to-market plan explored social channels and partnerships with funeral service providers.</p>
+            <ul className="space-y-2">
+              <li><span className="font-semibold text-[#8f7d69]">Product Marketing:</span> Monthly updates to the question list to keep conversations fresh, fully customizable accounts to protect privacy, and added features like Diary and Memory Box to deepen engagement.</li>
+              <li><span className="font-semibold text-[#8f7d69]">Social Media Marketing:</span> Official Facebook, Instagram, and Line@ accounts plus targeted ads to reach potential users online.</li>
+              <li><span className="font-semibold text-[#8f7d69]">Cooperation Partners:</span> funeral service providers (as channel partners), psychotherapists (to refine customized replies), and influencers / KOLs who can share Psyche&apos;s story.</li>
+            </ul>
+          </ContentCard>
+
+          <ContentCard image={Product_Pricing} alt="Psyche product categories and price table" title="Proposed Pricing &amp; Packaging">
+            <p>We proposed an individual package for people who wanted a customized voice and a family package for relatives who wanted to share a model through separate accounts.</p>
+            <ul className="space-y-2">
+              <li><span className="font-semibold text-[#8f7d69]">Customized Package – $1,399 per person</span> (or <span className="font-semibold text-[#8f7d69]">$1,799</span> without any existing voice materials): includes a customized dialogue model, customized vocals, and full access to the <span className="font-semibold text-[#8f7d69]">Diary</span> and <span className="font-semibold text-[#8f7d69]">Memory Box</span> features in Psyche.</li>
+              <li><span className="font-semibold text-[#8f7d69]">Family Package – $600 per person:</span> gives family members access to the same customized voice and conversation model, with their own private accounts.</li>
+            </ul>
+          </ContentCard>
+
           <ContentCard image={App_Feature} alt="Psyche app main flows" title="Project Motivation & App Features">
             <p>
               During the pandemic, millions of people around the world experienced bereavement at the same time.
@@ -114,7 +131,7 @@ const PsycheProject: FC = memo(() => {
                 </div>
               </AppleFrame>
 
-              <h2 className="mb-4 text-2xl font-semibold tracking-[-0.03em] text-[#26211c] sm:text-3xl">
+              <h2 className="case-study-heading">
                 Technical Know-why
               </h2>
 
@@ -132,23 +149,6 @@ const PsycheProject: FC = memo(() => {
               </div>
             </div>
           </div>
-
-          <ContentCard image={Product_Pricing} alt="Psyche product categories and price table" title="Product Pricing">
-            <p>Psyche offers tiered packages so users and families can choose the level of customization they need.</p>
-            <ul className="space-y-2">
-              <li><span className="font-semibold text-[#8f7d69]">Customized Package – $1,399 per person</span> (or <span className="font-semibold text-[#8f7d69]">$1,799</span> without any existing voice materials): includes a customized dialogue model, customized vocals, and full access to the <span className="font-semibold text-[#8f7d69]">Diary</span> and <span className="font-semibold text-[#8f7d69]">Memory Box</span> features in Psyche.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Family Package – $600 per person:</span> gives family members access to the same customized voice and conversation model, with their own private accounts.</li>
-            </ul>
-          </ContentCard>
-
-          <ContentCard image={Marketing_Strategy} alt="Psyche marketing strategy slide" title="Marketing Strategy">
-            <p>The marketing plan combines product design, social media, and professional partnerships to reach users who need long-term emotional support.</p>
-            <ul className="space-y-2">
-              <li><span className="font-semibold text-[#8f7d69]">Product Marketing:</span> Monthly updates to the question list to keep conversations fresh, fully customizable accounts to protect privacy, and added features like Diary and Memory Box to deepen engagement.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Social Media Marketing:</span> Official Facebook, Instagram, and Line@ accounts plus targeted ads to reach potential users online.</li>
-              <li><span className="font-semibold text-[#8f7d69]">Cooperation Partners:</span> funeral service providers (as channel partners), psychotherapists (to refine customized replies), and influencers / KOLs who can share Psyche&apos;s story.</li>
-            </ul>
-          </ContentCard>
 
           <ContentCard image={Fin_Plan} alt="Psyche financial plan pie charts" title="Financial Plan">
             <p>The initial funding plan focuses on building a minimum viable product and supporting early promotion. If the team secures venture capital, development can start immediately.</p>

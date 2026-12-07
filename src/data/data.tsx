@@ -1,9 +1,6 @@
 import {
   AcademicCapIcon,
   ArrowDownTrayIcon,
-  BuildingOffice2Icon,
-  CalendarIcon,
-  FlagIcon,
   MapIcon,
   SparklesIcon,
 } from '@heroicons/react/24/outline';
@@ -12,8 +9,8 @@ import {
 // import InstagramIcon from '../components/Icon/InstagramIcon';
 import LinkedInIcon from '../components/Icon/LinkedInIcon';
 import heroImage from '../images/background.jpg';
-import porfoliopsyche from '../images/portfolio/psyche/portfolio_psyche.jpg';
-import porfolionetflix from '../images/portfolio/Netflix/portfolio_Netflix.png'
+import porfoliopsyche from '../images/portfolio/psyche/App_Feature.png';
+import porfolionetflix from '../images/portfolio/Netflix/Netflix.png'
 import porfolioapple from '../images/portfolio/Apple/portfolio_Apple.png'
 import porfoliodelmonte from '../images/portfolio/DelMonte/portfolio_delmonte.jpg';
 import porfoliosmm from '../images/portfolio/smm/portfolio_smm.jpg';
@@ -37,8 +34,8 @@ import {
  * Page meta data
  */
 export const homePageMeta: HomepageMeta = {
-  title: 'Sherry Hsu Personal Website',
-  description: "",
+  title: 'Sherry Hsu | Marketing Analytics & Product Marketing',
+  description: 'Selected work in market intelligence, pricing, customer segmentation, and product positioning.',
 };
 
 /**
@@ -63,22 +60,17 @@ export type SectionId = (typeof SectionId)[keyof typeof SectionId];
  */
 export const heroData: Hero = {
   imageSrc: heroImage,
-  name: `I'm Sherry Hsu.`,
+  name: 'Sherry Hsu',
   description: (
-    <>
-      <p className="prose-sm text-[#746d65] sm:prose-base lg:prose-lg">
-  I'm Sherry Hsu (Hua-Ying Hsu, 徐華霙), a Master's student in Marketing at Purdue University, with interests in{" "}
-  <strong className="text-[#fffaf0]">
-    product marketing, strategic marketing, and marketing communications
-  </strong>.
-</p>
-    </>
+    <p className="text-base leading-relaxed">
+      I turn market data and customer research into recommendations on pricing, segmentation, and product positioning.
+    </p>
   ),
   actions: [
+    {href: `#${SectionId.Portfolio}`, text: 'View Selected Work', primary: true},
     {
       href: '/Resume.pdf',
-      text: 'Resume',
-      primary: true,
+      text: 'View Résumé',
       Icon: ArrowDownTrayIcon,
     },
   ],
@@ -89,14 +81,11 @@ export const heroData: Hero = {
  */
 export const aboutData: About = {
   profileImageSrc: profilepic,
-  description: `A Marketing Master’s student at Purdue who loves turning data into stories that help brands grow and connect with people. With skills in Python, SQL, and Power BI, I enjoy exploring marketing trends, asking the right questions, and uncovering insights that drive real impact.`,
+  description: 'My work spans market intelligence in semiconductors, consumer pricing research, and product strategy. My graduate studies in marketing are at Purdue University’s Mitch Daniels School of Business.',
   aboutItems: [
-    {label: 'Location', text: 'West Lafayette', Icon: MapIcon},
-    {label: 'Age', text: '23', Icon: CalendarIcon},
-    {label: 'Nationality', text: 'Taiwan', Icon: FlagIcon},
+    {label: 'Location', text: 'West Lafayette, IN', Icon: MapIcon},
     {label: 'Email', text: 'sherrycamschool@gmail.com', Icon: SparklesIcon},
-    {label: 'Study', text: 'Ms Marketing, Purdue University Mitch Daniels School of Business', Icon: AcademicCapIcon},
-    {label: 'Experience', text: 'Communications & Public Affairs Intern at Applied Materials Taiwan', Icon: BuildingOffice2Icon},
+    {label: 'Education', text: 'M.S. in Marketing, Purdue University', Icon: AcademicCapIcon},
   ],
 };
 
@@ -179,8 +168,10 @@ export const skills: SkillGroup[] = [
  */
 export const portfolioItems: PortfolioItem[] = [
   {
-    title: "Conjoint Analysis: Straming Services ",
-    description: `Applied choice-based conjoint analysis to measure how consumers trade off price, ads, screens, and unique features across streaming plans, then translated the findings into an interactive simulator.`,
+    title: "Streaming Pricing & Packaging",
+    description: `Price accounted for 42% of model-estimated importance in streaming plan choice.`,
+    indexTitle: "Streaming",
+    focus: "Pricing Research",
     url: "Netflix",
     image: porfolionetflix,
     tech: "Python, Vibe Coding, Tableau, Conjoint Analysis, Market Share Analysis",
@@ -196,8 +187,29 @@ export const portfolioItems: PortfolioItem[] = [
     ],
   },
   {
+    title: "Psyche Product Strategy",
+    description: `Co-founded a grief-support concept and used customer research to guide its positioning.`,
+    indexTitle: "Psyche",
+    focus: "Customer Research & Positioning",
+    url: "psyche",
+    image: porfoliopsyche,
+    tech: "Python、Product Strategy, Marketing Strategy",
+    link: [
+      {
+        text: "Slides",
+        href: "https://drive.google.com/file/d/1PSZx2bbyTs6PEURC7cSOfgumFuexYDxU/view?usp=drive_link",
+      },
+      {
+        text: "Operation Plan_Mandarin Version",
+        href: "https://drive.google.com/file/d/1lpC0DhFHYHau90au6DAbAHKsnxbunXTw/view?usp=drive_link",
+      },
+    ],
+  },
+  {
     title: "Apple Pricing Strategies",
-    description: `Analyzed Apple’s premium iPhone pricing through survey insights and financial validation, showing how brand equity, upgrade thresholds, and ecosystem lock-in sustain pricing power.`,
+    description: `Studied what helps Apple sustain premium iPhone prices.`,
+    indexTitle: "Apple",
+    focus: "Pricing Strategy",
     url: "Apple",
     image: porfolioapple,
     tech: "Python, Vibe Coding, Survey Design, Data Visualization",
@@ -213,8 +225,10 @@ export const portfolioItems: PortfolioItem[] = [
     ],
   },
   {
-    title: "Discovery Learning: Amtrak",
-    description: `Shifted Amtrak from “outdated transport” to a culturally resonant, creator-driven travel lifestyle by building #MyAmtrakView-style UGC and measuring engagement, CTR, app downloads, and community growth.`,
+    title: "Amtrak | Creator Campaign Proposal",
+    description: `Proposed a creator-led campaign to reach younger travelers.`,
+    indexTitle: "Amtrak",
+    focus: "Campaign Proposal",
     url: "amtrak",
     image: porfolioamtrak,
     tech: "Social Media Marketing, Icon Design",
@@ -230,8 +244,10 @@ export const portfolioItems: PortfolioItem[] = [
     ],
   },
   {
-    title: "Discovery Learning: Del Monte Food",
-    description: `Repositioned Del Monte from a “traditional canned food” brand to an “Intelligent Kitchen Partner” using preparedness + convenient wellness to win younger households.`,
+    title: "Del Monte | Brand Repositioning Proposal",
+    description: `Proposed a new role for Del Monte in the everyday pantry.`,
+    indexTitle: "Del Monte",
+    focus: "Brand Positioning Proposal",
     url: "DelMonte",
     image: porfoliodelmonte,
     tech: "Segamentation, Positioning, Communication Strategy",
@@ -247,8 +263,10 @@ export const portfolioItems: PortfolioItem[] = [
     ],
   },
   {
-    title: "Discovery Learning: Realworld.co",
-    description: `Branded Realworld as “your personal babysitter” for adulting, using short-form video, creator partnerships, and campus activations to convert anxious Gen Z into confident users.`,
+    title: "Realworld.co | Positioning Proposal",
+    description: `Proposed a clearer position for Realworld as a guide to adult responsibilities.`,
+    indexTitle: "Realworld.co",
+    focus: "Product Positioning Proposal",
     url: "realworld",
     image: porfoliorealworld,
     tech: "Digital Marketing, Creator Strategy, Growth Planning",
@@ -265,25 +283,10 @@ export const portfolioItems: PortfolioItem[] = [
   },
 
   {
-    title: "AI chatbot: Psyche",
-    description: `Designed a voice-driven companion that replicates a loved one’s voice and conversation style, paired with a Diary and Memory Box, to support users through prolonged grief.`,
-    url: "psyche",
-    image: porfoliopsyche,
-    tech: "Python、Product Strategy, Marketing Strategy",
-    link: [
-      {
-        text: "Slides",
-        href: "https://drive.google.com/file/d/1PSZx2bbyTs6PEURC7cSOfgumFuexYDxU/view?usp=drive_link",
-      },
-      {
-        text: "Operation Plan_Mandarin Version",
-        href: "https://drive.google.com/file/d/1lpC0DhFHYHau90au6DAbAHKsnxbunXTw/view?usp=drive_link",
-      },
-    ],
-  },
-  {
-    title: "Digital Marketing Strategy Optimization: ABD Architects",
-    description: `Redesigned ABD Architects’ website for conversions and supported it with a lightweight paid-search plan to drive qualified traffic.`,
+    title: "ABD Architects | Paid Search Audit",
+    description: `Audited Google Ads and found a gap in lead tracking.`,
+    indexTitle: "ABD Architects",
+    focus: "Paid Search & Measurement",
     url: "ABDarchitects",
     image: porfoliosabd,
     tech: "Search/GTM Planning, Google Ads Analysis, UI Design",
@@ -300,8 +303,9 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     title: "Undergrad Social Media Marketing",
-    description:
-      `Managed social media content and engagement campaigns for university associations and brands, driving measurable growth across Facebook and Instagram.`,
+    description: `Created social campaigns for university associations and brands.`,
+    indexTitle: "Social Media",
+    focus: "Content & Campaigns",
     url: "smm",
     image: porfoliosmm,
     tech: "Content Strategy, Social Media Marketing, Visual Design",

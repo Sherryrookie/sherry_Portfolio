@@ -21,9 +21,9 @@ const Header: FC = memo(() => {
   const navItems = useMemo(
     () =>
       [
-        {section: SectionId.About, type: 'scroll'},
-        {section: SectionId.Experience, type: 'scroll'},
         {section: SectionId.Portfolio, type: 'scroll'},
+        {section: SectionId.Experience, type: 'scroll'},
+        {section: SectionId.About, type: 'scroll'},
         {section: SectionId.Resume, type: 'page', href: '/Resume.pdf'},
         {section: SectionId.Skills, type: 'scroll'},
       ] as NavItemConfig[],
